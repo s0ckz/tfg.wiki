@@ -25,6 +25,10 @@ Toda skill worker é limitada a 70% via macro. Para passar desse limite, você d
 
 Você só pode ter uma conta no [painel](http://www.tfg.com.br/painel/login). Para essa conta, é possível criar até três contas para jogar no Shard. Dessas três contas, duas delas podem estar conectadas simultaneamente.
 
-### Existe algum limite para Stats / Skills (Stat Cap / Skill Cap) ?
+### Existe algum limite para Stats / Skills (Stat Cap / Skill Cap)?
 
 Não há limite.
+
+### Como são os rates das Skills?
+
+As Skills Combats possuem rate easy. Já as Skills Workers possuem rate hard.
