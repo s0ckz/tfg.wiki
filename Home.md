@@ -12,3 +12,5 @@ Aqui você encontrará informações cruciais para curtir o shard da melhor form
 * [[Coleta de Recursos]]
 * [[Eventos Disponíveis]]
 * [[Quests]]
+* [[Pontos de Interesses (POIs)]]
+* [[Sistema de Caça a Tesouros]]
