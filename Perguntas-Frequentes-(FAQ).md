@@ -32,3 +32,7 @@ Não há limite.
 ### Como são os rates das Skills?
 
 As Skills Combats possuem rate easy - 0,1% por acerto. Já as Skills Workers possuem rate hard.
+
+### É necessário carregar reagentes para conjurar magias?
+
+Sim.
