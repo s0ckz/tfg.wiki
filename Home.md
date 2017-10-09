@@ -10,3 +10,5 @@ Aqui você encontrará informações cruciais para curtir o shard da melhor form
 * [[Magias Habilitadas]]
 * [[PVP]]
 * [[Coleta de Recursos]]
+* [[Eventos Disponíveis]]
+* [[Quests]]
