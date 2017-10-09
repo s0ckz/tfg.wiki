@@ -7,3 +7,4 @@ Aqui você encontrará informações cruciais para curtir o shard da melhor form
 * [[Perguntas Frequentes (FAQ)|faq]]
 * [[Comandos Disponíveis|comandos]]
 * [[Paragons|paragons]]
+* [[Coleta de Recursos|coleta-recursos]]
