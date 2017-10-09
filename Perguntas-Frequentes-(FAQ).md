@@ -39,4 +39,4 @@ Sim.
 
 ### Onde posso encontrar mais monstros paragons?
 
-A pergunta não é onde, e sim quando! A cada hora, os monstros [[Paragons]] têm maior probabilidade de nascer nos [[Pontos de Interesses (POIs)]]
+A pergunta não é onde, e sim quando! A cada hora, os monstros [[Paragons]] têm maior probabilidade de nascer nos [[Pontos de Interesses (POIs)]].
