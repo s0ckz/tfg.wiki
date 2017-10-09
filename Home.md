@@ -5,4 +5,5 @@ Aqui você encontrará informações cruciais para curtir o shard da melhor form
 # Índice
 
 * [[Perguntas Frequentes (FAQ)|faq]]
+* [[Comandos Disponíveis|comandos]]
 * [[Paragons|paragons]]
