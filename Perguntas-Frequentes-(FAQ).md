@@ -16,3 +16,7 @@
 1. [[Poisoning]]
 1. [[Tailoring]]
 1. [[Tinkering]]
+
+### Por que minha Skill XXX não passa de 70%?
+
+Toda skill worker é limitada a 70% via macro. Para passar desse limite, você deve utilizar [[Power Scrolls]], que podem ser capturados em [[Paragons]], [[Champion Spawns]] ou comprados de outros jogadores.
