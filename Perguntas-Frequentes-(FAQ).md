@@ -31,4 +31,4 @@ Não há limite.
 
 ### Como são os rates das Skills?
 
-As Skills Combats possuem rate easy. Já as Skills Workers possuem rate hard.
+As Skills Combats possuem rate easy - 0,1% por acerto. Já as Skills Workers possuem rate hard.
