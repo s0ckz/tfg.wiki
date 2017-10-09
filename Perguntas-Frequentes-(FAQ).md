@@ -36,3 +36,7 @@ As Skills Combats possuem rate easy - 0,1% por acerto. Já as Skills Workers pos
 ### É necessário carregar reagentes para conjurar magias?
 
 Sim.
+
+### Onde posso encontrar mais monstros paragons?
+
+A pergunta não é onde, e sim quando! A cada hora, os monstros [[Paragons]] têm maior probabilidade de nascer nos [[Pontos de Interesses (POIs)]]
