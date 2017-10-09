@@ -40,3 +40,7 @@ Sim.
 ### Onde posso encontrar mais monstros paragons?
 
 A pergunta não é onde, e sim quando! A cada hora, os monstros [[Paragons]] têm maior probabilidade de nascer nos [[Pontos de Interesses (POIs)]].
+
+### Estou recebendo mensagens de CS/FPS Patch detectado mas não utilizo nada disso. O que devo fazer?
+
+Se você estiver utilizando o Injection, desative a opção FPS Patch. Caso contrário, é normal um falso positivo eventualmente. Se isso sempre ocorrer, favor contatar a Staff.
