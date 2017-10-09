@@ -20,3 +20,7 @@
 ### Por que minha Skill XXX não passa de 70%?
 
 Toda skill worker é limitada a 70% via macro. Para passar desse limite, você deve utilizar [[Power Scrolls]], que podem ser capturados em [[Paragons]], [[Champion Spawns]] ou comprados de outros jogadores.
+
+### Qual o limite de contas?
+
+Você só pode ter uma conta no [painel](www.tfg.com.br/painel/login). Para essa conta, é possível criar até três contas para jogar no Shard. Dessas três contas, duas delas podem estar conectadas simultaneamente.
