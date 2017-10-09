@@ -14,3 +14,4 @@ Aqui você encontrará informações cruciais para curtir o shard da melhor form
 * [[Quests]]
 * [[Pontos de Interesses (POIs)]]
 * [[Sistema de Caça a Tesouros]]
+* [[Casas]]
