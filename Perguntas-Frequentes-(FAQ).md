@@ -44,3 +44,15 @@ A pergunta não é onde, e sim quando! A cada hora, os monstros [[Paragons]] tê
 ### Estou recebendo mensagens de CS/FPS Patch detectado mas não utilizo nada disso. O que devo fazer?
 
 Se você estiver utilizando o Injection, desative a opção FPS Patch. Caso contrário, é normal um falso positivo eventualmente. Se isso sempre ocorrer, favor contatar a Staff.
+
+### O que são armas Magic Blood?
+
+'Magic Blood' é um tipo de arma que dá dano duplo em monstros da categoria Dragon (Balron, Daemon, Drake, Dragon, Wyrmm, etc).
+Qualquer monstro pode dropar essas armas, entretanto a chance é maior nos monstros do tipo Blood.
+Estas armas podem ser reparadas utilizando os ingots de bloodrock.
+
+### O que são armas Magic Silver?
+
+'Magic Silver' é um tipo de arma que dá dano duplo em monstros da categoria Undead (Skeleton, Zombie, Mummy, Lich, etc).
+Qualquer monstro pode dropar essas armas, entretanto a chance é maior nos monstros do tipo Silver.
+Estas armas podem ser reparadas utilizando os ingots de silver.
