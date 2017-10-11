@@ -49,10 +49,10 @@ Se você estiver utilizando o Injection, desative a opção FPS Patch. Caso cont
 
 'Magic Blood' é um tipo de arma que dá dano duplo em monstros da categoria Dragon (Balron, Daemon, Drake, Dragon, Wyrmm, etc).
 Qualquer monstro pode dropar essas armas, entretanto a chance é maior nos monstros do tipo Blood.
-Estas armas podem ser reparadas utilizando os ingots de bloodrock.
+Estas armas podem ser reparadas utilizando ingots de bloodrock.
 
 ### O que são armas Magic Silver?
 
 'Magic Silver' é um tipo de arma que dá dano duplo em monstros da categoria Undead (Skeleton, Zombie, Mummy, Lich, etc).
 Qualquer monstro pode dropar essas armas, entretanto a chance é maior nos monstros do tipo Silver.
-Estas armas podem ser reparadas utilizando os ingots de silver.
+Estas armas podem ser reparadas utilizando ingots de silver.
