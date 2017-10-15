@@ -1,5 +1,3 @@
-# Perguntas Frequentes (FAQ)
-
 ### Quais skills são consideradas worker?
 
 1. [[Alchemy]]
