@@ -2,7 +2,7 @@
 
 * Influência no dano;
 * É obrigado ser GM para [[Power Blows]];
-* Possibilitar ressuscitar players a partir de 85% de Skill. É necessário ter 85% ou mais de [[Healing]] também.
+* Possibilita ressuscitar players a partir de 85% de Skill com bandagens. É necessário ter 85% ou mais de [[Healing]] também.
 
 ### Macro para UO Steam
 
