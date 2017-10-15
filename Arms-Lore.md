@@ -6,14 +6,17 @@
 ### Macro para UO Steam
 
 ```
+if not @findobject 'arma-arms-lore'
+  promptalias 'arma-arms-lore'
+endif
 while not dead
   warmode 'off'
   msg 'guards'
-  autotargetself
-  useskill 'Anatomy'
+  autotargetobject 'arma-arms-lore'
+  useskill 'Arms Lore'
   clearjournal
   for 30
-    if @injournal 'identificar' or @injournal 'looks'
+    if @injournal 'certo' or @injournal 'repair'
       break
     endif
     pause 100
