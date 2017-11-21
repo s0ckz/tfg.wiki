@@ -30,6 +30,7 @@ Caso não dê nenhum erro, o Orion já está pronto para uso.
 ### Skills
 1. F2: Skill Hiding;
 1. F4: Skill Meditation;
+1. Alt+T: Macro de Taming;
 
 ### Spells
 1. F5: Spell Magic Reflect;
@@ -40,6 +41,10 @@ Caso não dê nenhum erro, o Orion já está pronto para uso.
 1. F10: Spell FlameStrike;
 1. F11 ou Scroll Down: Sair de Paralyze com Magic Arrow na Explosion;
 1. F12: Macro de Recall na Segunda Runa da Primeira Página - basta mudar pro seu equivalente;
+1. Alt+X: Spells Protection, Reactive Armor, Agility & Magic Reflection;
+1. Alt+J: Spell Ressurection;
+1. AltGr+P (AltGr é o Alt da direita, que é equivalente a usar Ctrl+Alt): Spell Paralyze Field na coordenada atual;
+1. Alt+W: Spell Wall of Stone na coordenada atual;
 
 ### Armas
 1. Ctrl+Q: Equipar Executioner's Axe e atacar - mostra o target - se quiser tirar, basta substituir UseType por EquipT;
@@ -56,11 +61,14 @@ Caso não dê nenhum erro, o Orion já está pronto para uso.
 
 ### Outros 
 1. F1: Parar todas as macros;
-1. Alt+X: Spells Protection, Reactive Armor, Agility & Magic Reflection;
-1. Alt+J: Spell Ressurection;
-1. AltGr+P (AltGr é o Alt da direita, que é equivalente a usar Ctrl+Alt): Spell Paralyze Field na coordenada atual;
-1. Alt+W: Spell Wall of Stone na coordenada atual;
 1. Alt+D: Macro de abrir porta;
 1. Ctrl+D: Macro de pegar item - você roda a macro, clica no item e ele puxa pra backpack;
 1. Alt+F: Macro de Follow - você roda a macro, clica no mobile e ele vai ser seguido;
-1. Alt+T: Macro de Taming;
+
+### Mudança de atalho
+
+1. No Orion Assistant, vá em Scripts / Hotkeys;
+1. Clique na macro que deseja mudar
+1. Clique na caixa de texto ao lado de Hotkey;
+1. Tecle o novo atalho;
+1. Clique no ícone do lápis.
