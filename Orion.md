@@ -8,7 +8,11 @@ Link: [clique aqui](http://www.tfg.com.br/site/orion)
 1. Execute o arquivo OrionLauncher.exe dentro de [pasta do Orion TFG]\Orion Launcher\OrionLauncher.exe
 1. Clique em "Launch"
 
-Caso não dê nenhum erro, o Orion já está pronto para uso. 
+Caso não dê nenhum erro, o Orion já está pronto para uso.
+
+## Patches
+
+Para remover tetos de casas, árvores cortadas & chão de mina quadriculado, o prório Orion disponibiliza isso na parte de Options do Ultima Online.
 
 ## Como utilizar macros já configuradas
 
