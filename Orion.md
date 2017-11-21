@@ -39,3 +39,13 @@ Caso não dê nenhum erro, o Orion já está pronto para uso.
 1. Ctrl+Q: Equipar Executioner's Axe e atacar - mostra o target - se quiser tirar, basta substituir UseType por EquipT;
 1. Ctrl+A: Equipar Bow e atacar - mostra o target - se quiser tirar, basta substituir UseType por EquipT;
 1. Ctrl+Z: Equipar War Fork e atacar - mostra o target - se quiser tirar, basta substituir UseType por EquipT;
+1. Shift+F1: Desarmar;
+1. AltGr+L (AltGr é o Alt da direita, que é equivalente a usar Ctrl+Alt): Tomar Life Boost;
+1. AltGr+M (AltGr é o Alt da direita, que é equivalente a usar Ctrl+Alt): Tomar Mana Boost;
+1. Alt+R: Tomar Refilling;
+1. Alt+E: Tomar Total Refresh;
+1. Alt+C: Tomar Greater Cure;
+1. Alt+X: Spells Protection, Reactive Armor, Agility & Magic Reflection;
+1. Alt+J: Spell Ressurection;
+1. AltGr+P (AltGr é o Alt da direita, que é equivalente a usar Ctrl+Alt): Spell Paralyze Field na coordenada atual;
+1. Alt+W: Spell Wall of Stone na coordenada atual;
