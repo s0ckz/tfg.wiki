@@ -22,4 +22,20 @@ Caso não dê nenhum erro, o Orion já está pronto para uso.
 
 ### Atalhos padrão
 
-1. 
+1. F1: Parar todas as macros;
+1. F2: Skill Hiding;
+1. F3: Macro de Next Target - qualquer um;
+1. Ctrl+F3: Macro de Next Target - humanos (incluindo Players) vivos;
+1. Alt+F3: Macro de Next Target - qualquer um - prioridade são os mais próximos;
+1. F4: Skill Meditation;
+1. F5: Spell Magic Reflect;
+1. F6: Spell Greater Heal;
+1. F7: Spell Lightning;
+1. F8: Spell Paralyze;
+1. F9: Spell Magic Arrow;
+1. F10: Spell FlameStrike;
+1. F11 ou Scroll Down: Sair de Paralyze com Magic Arrow na Explosion;
+1. F12: Macro de Recall na Segunda Runa da Primeira Página - basta mudar pro seu equivalente;
+1. Ctrl+Q: Equipar Executioner's Axe e atacar - mostra o target - se quiser tirar, basta substituir UseType por EquipT;
+1. Ctrl+A: Equipar Bow e atacar - mostra o target - se quiser tirar, basta substituir UseType por EquipT;
+1. Ctrl+Z: Equipar War Fork e atacar - mostra o target - se quiser tirar, basta substituir UseType por EquipT;
