@@ -49,3 +49,7 @@ Caso não dê nenhum erro, o Orion já está pronto para uso.
 1. Alt+J: Spell Ressurection;
 1. AltGr+P (AltGr é o Alt da direita, que é equivalente a usar Ctrl+Alt): Spell Paralyze Field na coordenada atual;
 1. Alt+W: Spell Wall of Stone na coordenada atual;
+1. Alt+D: Macro de abrir porta;
+1. Ctrl+D: Macro de pegar item - você roda a macro, clica no item e ele puxa pra backpack;
+1. Alt+F: Macro de Follow - você roda a macro, clica no mobile e ele vai ser seguido;
+1. Alt+T: Macro de Taming;
