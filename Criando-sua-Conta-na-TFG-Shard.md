@@ -1,0 +1,34 @@
+Entre no site http://www.tfgshard.com.br/painel/cadastro
+Preencha os campos do formulário com seus dados pessoais.
+
+![](http://i65.tinypic.com/ne9fua.jpg)
+
+Em seguida vá no menu Contas in game > Criar nova conta
+Na tela que aparece crie sua conta no Ultima Online
+*O login não será o nome do seu personagem e sim da conta do jogo.
+
+![](http://i64.tinypic.com/2m7wz2u.jpg)
+
+Após criada a conta, espera até o próximo World Save do jogo para fazer o login e começar a jogar. O WS ocorre a cada 30 minutos.
+Enquanto isso, faça o [download](http://download.cnet.com/Ultima-Online-Mondain-s-Legacy-client/3000-7540_4-10432237.html) da instalação do jogo.
+
+Finalizado o download basta executar a instalação através do arquivo _UOML_setup.exe_
+Depois faça download do [Kit TFG](http://www.tfgshard.com.br/site/kit)
+
+Utilize um descompactador como o winrar e copie todos os arquivos do Kit TFG para a pasta raiz do jogo instalado. Normalmente se encontra no caminho:
+C:\Program Files (x86)\EA Games\Ultima Online Mondain's Legacy
+Autorize a substituição dos arquivos.
+
+![](http://i67.tinypic.com/2n7jfjr.jpg)
+
+Abra o arquivo _login.cfg_ localizado dentro da pasta raiz do UO utilizando o bloco de notas do windows e certifique-se que esteja com o endereço da TFG Shard:
+LoginServer=uo.tfg.com.br,2593
+
+O executável padrão para iniciar o jogo é o arquivo _client_5.0.9.1.exe_
+É importante clicar o botão direito neste arquivo, ir em Propriedades > Compatibilidade > Modo de compatibilidade. Marque esta opção e selecione Windows XP (Service Pack 3)
+E marque também a última opção “Executar este programa como administrador”
+Clique em Aplicar
+
+![](http://i64.tinypic.com/125mljq.jpg)
+
+Passados 30 minutos ou menos, e após todos os procedimentos de instalação do jogo, você poderá então fazer o login, criar seu personagem e começar a jogar.
