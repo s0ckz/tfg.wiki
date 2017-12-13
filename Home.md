@@ -5,6 +5,7 @@ Aqui você encontrará informações cruciais para curtir o shard da melhor form
 # Índice
 
 * [[Criando sua Conta na TFG Shard]]
+* [[Começando a Jogar]]
 * [[Perguntas Frequentes (FAQ)]]
 * [[Comandos Disponíveis]]
 * [[Skills]]
