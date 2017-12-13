@@ -29,6 +29,6 @@ O executável padrão para iniciar o jogo é o arquivo _client_5.0.9.1.exe_
 E marque também a última opção “Executar este programa como administrador”
 Clique em Aplicar
 
-![](http://i64.tinypic.com/125mljq.jpg)
+![](http://i68.tinypic.com/ih6wkx.jpg)
 
 Passados 30 minutos ou menos, e após todos os procedimentos de instalação do jogo, você poderá então fazer o login, criar seu personagem e começar a jogar.
