@@ -1,3 +1,39 @@
+### Skills Diversas
+
+1. [[Alchemy]]
+1. [[Blacksmithing]]
+1. [[Bowcraft/Fletching]]
+1. [[Carpentry]]
+1. [[Cooking]]
+1. [[Fishing]]
+1. [[Healing]]
+1. [[Herding]]
+1. [[Lockpicking]]
+1. [[Lumberjacking]]
+1. [[Magery]]
+1. [[Meditation]]
+1. [[Mining]]
+1. [[Musicianship]]
+1. [[Remove Trap]]
+1. [[Resisting Spells]]
+1. [[Snooping]]
+1. [[Spellweaving]]
+1. [[Stealing]]
+1. [[Stealth]]
+1. [[Tailoring]]
+1. [[Tinkering]]
+1. [[Veterinary]]
+
+### Combate
+
+1. [[Archery]]
+1. [[Fencing]]
+1. [[Mace Fighting]]
+1. [[Parrying]]
+1. [[Swordsmanship]]
+1. [[Tactics]]
+1. [[Wrestling]]
+
 ### Ações
 
 1. [[Animal Taming]]
