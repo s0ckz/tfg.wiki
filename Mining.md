@@ -4,9 +4,9 @@
 * É preciso utilizar uma Pickaxe;
 * Mining é uma [[Worker Skill]], ou seja, sobe até 70.1 com macro, até 95.1 com [[Power Scrolls]] e até 100.1 com [[Recipe Scrolls]].
 
-####[Macro de Mining em Minoc para EasyUO](https://github.com/s0ckz/tfg/files/1563174/MinigTFGMinoc.txt)
+#### [Macro de Mining em Minoc para EasyUO](https://github.com/s0ckz/tfg/files/1563174/MinigTFGMinoc.txt)
 
-####Ores disponíveis por ordem de raridade
+#### Ores disponíveis por ordem de raridade
 ```
 1 - Ceramic
 2 - Iron
@@ -27,7 +27,7 @@
 17 - Mytheril
 18 - Adamantium
 ```
-####Pedras disponíveis por ordem de raridade
+#### Pedras disponíveis por ordem de raridade
 ```
 1 - Sapphire
 2 - Diamond
