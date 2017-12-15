@@ -1,4 +1,4 @@
-* Power Scrolls são scrolls especiais utilizadas para evoluir entre 70.1 e 95.1 de cada uma das [[Worker Skills]]
+* Power Scrolls são scrolls especiais utilizadas para evoluir entre 70.1 e 95.1 de cada uma das [[Worker Skill]]
 * Estas scrolls especiais são encontradas principalmente em monstros do tipo [[Paragons]] ou em [[Champion Spawns]]
 * Podem ser negociadas livremente entre os players
 * De posso de uma "PS" na mochila, basta clicar duas vezes nela e sua skill irá aumentar.
