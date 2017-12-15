@@ -5,11 +5,13 @@
 ### Macros básicos para PvP no UO Steam
 
 ```
+//magic arrow no ultimo alvo
 cast "Magic Arrow"
 waitfortarget 1500
 target! 'last'
 ```
 ```
+//paralyze no ultimo alvo
 cast "Paralyze"
 waitfortarget 1500
 target! 'last'
