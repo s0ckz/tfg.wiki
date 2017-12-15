@@ -1,7 +1,7 @@
 ### Skills Diversas
 
 1. [[Alchemy]]
-1. [[Blacksmithing]]
+1. [[Blacksmithy]]
 1. [[Bowcraft/Fletching]]
 1. [[Carpentry]]
 1. [[Cooking]]
