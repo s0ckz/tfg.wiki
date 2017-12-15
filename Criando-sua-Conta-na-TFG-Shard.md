@@ -1,7 +1,7 @@
 Entre no site http://www.tfgshard.com.br/painel/cadastro
 Preencha os campos do formulário com seus dados pessoais.
 
-![](https://github.com/s0ckz/tfg/1.jpg)
+![1](https://user-images.githubusercontent.com/34516062/34048268-3ebd425c-e19a-11e7-822d-2cf21f660000.jpg)
 
 Em seguida vá no menu Contas in game > Criar nova conta
 Na tela que aparece crie sua conta no Ultima Online
