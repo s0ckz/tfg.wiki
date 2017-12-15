@@ -22,7 +22,7 @@ if @injournal 'aceita voce' 'system'
 else
   warmode 'off'
   usetype '0xeb2' //tame harp
-  waitfortarget 1500
+  waitfortarget 15000
   target! 'last'
   pause 6000
 endif
@@ -34,7 +34,7 @@ endif
 if @injournal 'aceita voce' 'system'
   pause 200
   usetype '0x0F0E' '118'  //shrink potion
-  waitfortarget 1500
+  waitfortarget 15000
   target! 'last'
   pause 400
   @clearjournal
@@ -42,7 +42,7 @@ if @injournal 'aceita voce' 'system'
 else
   warmode 'off'
   usetype '0xeb2'  //tame harp
-  waitfortarget 1500
+  waitfortarget 15000
   target! 'last'
   pause 5500
 endif
