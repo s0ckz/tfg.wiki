@@ -2,7 +2,7 @@
 
 1. [[Alchemy]]
 1. [[Animal Taming]]
-1. [[Blacksmithing]]
+1. [[Blacksmithy]]
 1. [[Cartography]]
 1. [[Bowcraft]]
 1. [[Carpentry]]
