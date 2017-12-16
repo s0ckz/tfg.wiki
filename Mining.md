@@ -4,7 +4,8 @@
 * É preciso utilizar uma Pickaxe;
 * Mining é uma [[Worker Skill]], ou seja, sobe até 70.1 com macro, até 95.1 com [[Power Scrolls]] e até 100.1 com [[Recipe Scrolls]].
 * Quanto mais skill, maior a chance de pegar bons ores.
-* GM Mining não erra smelting.
+* GM Mining não erra smelting;
+* Tanto os ores quanto as pedras mais raros podem ser mais facilmente encontrados em algumas minas do que outras.
 
 #### [Macro de Mining em Minoc para EasyUO](https://github.com/s0ckz/tfg/files/1563174/MinigTFGMinoc.txt)
 
