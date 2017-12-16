@@ -1,6 +1,6 @@
 ### Funções
 
-* Esta Skill é necessária para coletar ores e pedras nas minas e também transformá-los em ingots (smelting);
+* Esta Skill é necessária para coletar ores e pedras nas minas e também transformar os ores em ingots (smelting);
 * É preciso utilizar uma Pickaxe;
 * Mining é uma [[Worker Skill]], ou seja, sobe até 70.1 com macro, até 95.1 com [[Power Scrolls]] e até 100.1 com [[Recipe Scrolls]].
 * Quanto mais skill, maior a chance de pegar bons ores.
