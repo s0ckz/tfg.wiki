@@ -10,8 +10,8 @@
 
 #### Ores disponíveis por ordem de raridade:
 ```
-1 - Ceramic
-2 - Iron
+1 - Iron
+2 - Ceramic
 3 - Rusty
 4 - Dull Copper
 5 - Old Copper
@@ -27,11 +27,18 @@
 15 - Blood Rock
 16 - Black Rock
 17 - Mytheril
-18 - Adamantium
+18 - Order
+19 - Chaos
+20 - Adamantium
 ```
 #### Pedras disponíveis por ordem de raridade:
 ```
-1 - Sapphire
-2 - Diamond
-3 - Emerald
+1 - Citrines
+2 - Tourmalines
+3 - Amethysts
+4 - Sapphire
+5 - Star Sapphire
+6 - Emerald
+7 - Rubies
+8 - Diamond
 ```
