@@ -12,3 +12,10 @@ usetype! '0x1034'  //saw
 @automenu '' 'board'
 pause '2800'
 ```
+ou
+
+```
+usetype! '0x1034'  //saw
+@automenu '' 'blank scroll' 'blank scroll' 'blank scroll'
+pause '3000'
+```
