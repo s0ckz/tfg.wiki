@@ -15,24 +15,20 @@
 3 - Tuna
 4 - Golden Fish
 5 - Magical Fish
-
 ```
 
 ### Macro simples para subir a Skill até 70.1 no UO Steam
 
 #### Instruções do macro:
 
-* Tenha na bag: vara de pesca, faca e comida;
+* Rode o macro em um barco, em uma região onde o barco possa navegar bastante para frente;
+* Tenha na mochila: vara de pesca, faca e comida;
 * Fique posicionado próximo ao container do barco;
 
 ```
 if not @findobject 'vara'
   headmsg 'Selecione a vara de pesca'
   promptalias 'vara'
-endif
-if not @findobject 'container'
-  headmsg 'Selecione o container do barco'
-  promptalias 'container'
 endif
 if not @findobject 'faca'
   headmsg 'Selecione uma faca'
@@ -41,6 +37,10 @@ endif
 if not @findobject 'comida'
   headmsg 'Selecione uma comida'
   promptalias 'comida'
+endif
+if not @findobject 'container'
+  headmsg 'Selecione o container do barco'
+  promptalias 'container'
 endif
 if skill 'fishing' < 70
   while not @injournal 'There are no fish'
@@ -100,3 +100,5 @@ else
   stop
 endif
 ```
+
+* O macro funciona de maneira simples, pesca em quatro pontos distintos por 2x, come comida, pega a faca e corta os 4 tipos de peixes mais comuns, anda um pouco com o barco para frente, guarda todos os peixes cortados no container do barco e continua pescando.
