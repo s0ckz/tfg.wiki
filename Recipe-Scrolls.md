@@ -1,6 +1,6 @@
 * Recipe Scrolls são scrolls especiais utilizadas para "destravar" e evoluir de 95.1 a 100.1 de cada uma das [[Worker Skill]];
 * Estas scrolls especiais são encontradas em qualquer monstro, principalmente em monstros do tipo [[Paragons]] ou em [[Champion Spawns]];
-* Podem ser negociadas livremente entre os players antes de ser decifrada, depois de decifrada se tornará um item newbie e não será possível trocar ou comercializar;
+* Pode ser negociada livremente entre os players antes de ser decifrada, depois de decifrada se tornará um item newbie e não será possível trocar ou comercializar;
 * De posse de uma "RS" na mochila, procure por um NPC Skill Teacher, ele cobrará o valor de 100.000gps para decifrar cada scroll;
 * Os NPCs Skill Teachers gostam de se esconder em dungeons, e trocam de lugar todos os dias as 21h;
 * Após decifrada, clique duas vezes na scroll e veja o que será preciso fazer para evoluir a skill;
