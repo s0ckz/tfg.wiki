@@ -1,0 +1,8 @@
+### Comandos utilizados dentro de casas
+
+house help | informa todos os comandos
+bank | abre o banco
+i wish to lock this down | trava itens no chão
+i wish to release this | libera itens travados
+i wish to secure this | trava segura containers
+i wish to unsecure this | destrava containers
