@@ -1,0 +1,102 @@
+### Funções
+
+* Esta Skill é necessária para pescar;
+* É preciso utilizar um Fishing Pole;
+* Não é possível pescar em cima de uma montaria;
+* Quanto mais skill, maior a chance de pegar peixes mágicos;
+* Fishing é uma [[Worker Skill]], ou seja, sobe até 70.1 com macro, até 95.1 com [[Power Scrolls]] e até 100.1 com [[Recipe Scrolls]].
+* Existe buffer diário para fishing. Para consultar o buffer digite **_.buffer_** ingame.
+
+#### Peixes disponíveis por ordem de raridade.
+
+```
+1 - Big Fish Marrom/Amarelo/Verde/Roxo
+2 - Large Fish
+3 - Tuna
+4 - Golden Fish
+5 - Magical Fish
+
+```
+
+### Macro simples para subir a Skill até 70.1 no UO Steam
+
+#### Instruções do macro:
+
+* Tenha na bag: vara de pesca, faca e comida;
+* Fique posicionado próximo ao container do barco;
+
+```
+if not @findobject 'vara'
+  headmsg 'Selecione a vara de pesca'
+  promptalias 'vara'
+endif
+if not @findobject 'container'
+  headmsg 'Selecione o container do barco'
+  promptalias 'container'
+endif
+if not @findobject 'faca'
+  headmsg 'Selecione uma faca'
+  promptalias 'faca'
+endif
+if not @findobject 'comida'
+  headmsg 'Selecione uma comida'
+  promptalias 'comida'
+endif
+if skill 'fishing' < 70
+  while not @injournal 'There are no fish'
+    for 2
+      if useobject 'vara'
+        waitfortarget 15000
+        targettileoffset! -4 -4 -3
+        pause 3500
+      endif
+      if useobject 'vara'
+        waitfortarget 15000
+        targettileoffset! -4 4 -3
+        pause 3500
+      endif
+      if useobject 'vara'
+        waitfortarget 15000
+        targettileoffset! 4 -4 -3
+        pause 3500
+      endif
+      if useobject 'vara'
+        waitfortarget 15000
+        targettileoffset! 4 4 -3
+        pause 3500
+      endif
+    endfor
+  endwhile
+  useobject 'comida'
+  pause 500
+  useobject 'faca'
+  waitfortarget 15000
+  targettype '0x9cd' // peixe marrom
+  pause 1000
+  useobject 'faca'
+  waitfortarget 15000
+  targettype '0x9cf' // peixe amarelo
+  pause 1000
+  useobject 'faca'
+  waitfortarget 15000
+  targettype '0x9cc' // peixe verde
+  pause 1000
+  useobject 'faca'
+  waitfortarget 15000
+  targettype '0x9ce' // peixe roxo
+  pause 1000
+  canceltarget
+  msg 'foreward'
+  pause 3000
+  msg 'stop'
+  pause 3000
+  @clearjournal
+  while @findtype '0x97a' '0' 'backpack'
+    moveitem! 'found' 'container'
+    pause 400
+  endwhile
+else
+  headmsg 'Fishing complete!'
+  stop
+endif
+```
