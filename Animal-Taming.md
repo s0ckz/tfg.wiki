@@ -7,6 +7,7 @@
 * Tanto o tempo máximo quanto o limite máximo serão menores para quem tenha maior skill de Taming;
 * Quem é GM em Animal Taming tem 2x mais chances de taming para qualquer bicho;
 * A fome e a Skill [[Animal Lore]] influenciam no Animal Taming;
+* O percentual da skill sobe independentemente do tipo de animal utilizado no macro, a skill sobe tanto no erro quanto no acerto.
 * Animal Taming é uma [[Worker Skill]], ou seja, sobe até 70.1 com macro, até 95.1 com [[Power Scrolls]] e até 100.1 com [[Recipe Scrolls]].
 
 ### Macro para subir a Skill até 70.1 no UO Steam
