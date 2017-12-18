@@ -5,9 +5,9 @@
 | .paragons | horários e locais de [[Paragons]] |
 | .vipshop | menu [[Área VIP TFG]] |
 | .myrank | ranking PvP e PvM |
-| .myeventpoints | Pontos obtidos em Eventos |
+| .myeventpoints | pontos obtidos em eventos |
 | .epshop | troca event points |
-| .buffer | Buffer Mining, Fishing e Lumber |
+| .buffer | buffer Mining, Fishing e Lumber |
 | .open_door | abre e fecha portas |
 | banker cheque $ | faz um cheque no valor $ |
 | bank balance | informa o total em dinheiro |
@@ -25,6 +25,14 @@
 | .gate página,posição | gate pelo Rune Book |
 | .recall set | escolher Rune Book principal |
 | .gate set| escolher Rune Book principal |
+| .online| ver quantos players online |
+| .discord | link para o discord (chat) |
+| .votar | votar na TFG Shard |
+| .titulo | mudar sua titulação no paperdoll |
+| .lista | ver player online |
+| .pm | mensagem privada para outro player |
+| .reply | responder um pm |
+| .private | não mandar e não responder mensagens |
 
 
 ### Comandos utilizados dentro de casas
