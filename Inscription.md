@@ -53,4 +53,4 @@ while @findtype '0x1f32' '0' 'backpack'
 endwhile
 ```
 
-* O macro funciona fazendo scrolls de Magic Arrow até a mana chegar em 10 pts, quando então começa a meditar. De certa forma irá subor a skill [[Meditation]] também. Enquanto as scrolls são feitas, vão sendo colocadas no container.
+* O macro funciona fazendo scrolls de Magic Arrow até a mana chegar em 10 pts, quando então começa a meditar. De certa forma irá subir a skill [[Meditation]] também. Enquanto as scrolls são feitas, vão sendo colocadas no container.
