@@ -3,7 +3,7 @@
 | Comando       | Função          |
 | ------------- |:-------------:|
 | .paragons | horários e locais de [[Paragons]] |
-| .vipshop | menu [[VipShop]] TFG |
+| .vipshop | menu [[Área VIP TFG]] |
 | .myrank | ranking PvP e PvM |
 | .open_door | abre e fecha portas |
 | .invis | toma poção invisibility |
