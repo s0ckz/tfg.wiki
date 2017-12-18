@@ -9,7 +9,7 @@
 
 #### Instruções do macro:
 
-* Rode o macro em um local seguro com um baú perto no chão;
+* Rode o macro em um local seguro com um baú no chão;
 * Tenha na mochila: blank scrolls, reagentes e comida;
 * Este macro especificamente faz scrolls de Magic Arrow que consome apenas Sulfurous Ash;
 * Posição ideal como na imagem:
@@ -52,3 +52,5 @@ while @findtype '0x1f32' '0' 'backpack'
   pause 400
 endwhile
 ```
+
+* O macro funciona fazendo scrolls de Magic Arrow até a mana chegar em 10 pts, quando então começa a meditar. De certa forma irá subor a skill [[Meditation]] também. Enquanto as scrolls são feitas, vão sendo colocadas no container.
