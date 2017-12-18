@@ -1,3 +1,14 @@
+### Comandos diversos in game 
+
+| Comando       | Função          |
+| ------------- |:-------------:|
+| .paragons | horários e locais de [[Paragons]] |
+| .vipshop | menu [[VipShop]] TFG |
+| .myrank | ranking PvP e PvM |
+| .open_door | abre e fecha portas |
+| .invis | toma poção invisibility |
+| banker cheque $ | faz um cheque no valor $ |
+
 ### Comandos utilizados dentro de casas
 
 | Comando       | Função          |
