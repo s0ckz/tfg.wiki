@@ -13,7 +13,9 @@
 * Tenha na mochila: blank scrolls, reagentes e comida;
 * Este macro especificamente faz scrolls de Magic Arrow que consome apenas Sulfurous Ash;
 * Posição ideal como na imagem:
+
 ![inscript](https://user-images.githubusercontent.com/34516062/34085613-91ba53c8-e37a-11e7-964c-79096d07fa58.jpg)
+
 
 ```
 if not @findobject 'blankscrolls'
