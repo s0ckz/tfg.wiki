@@ -23,7 +23,11 @@
 
 * Rode o macro em um barco, em uma região onde o barco possa navegar bastante para frente;
 * Tenha na mochila: vara de pesca, faca e comida;
-* Fique posicionado próximo ao container do barco;
+* Fique posicionado próximo ao container do barco como na foto;
+* O barco pode estar em qualquer posição;
+
+![fishing](https://user-images.githubusercontent.com/34516062/34085924-4c84915c-e37e-11e7-85f0-89ddfe7a0f0d.jpg)
+
 
 ```
 if not @findobject 'vara'
