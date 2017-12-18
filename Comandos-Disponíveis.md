@@ -5,10 +5,27 @@
 | .paragons | horários e locais de [[Paragons]] |
 | .vipshop | menu [[Área VIP TFG]] |
 | .myrank | ranking PvP e PvM |
+| .myeventpoints | Pontos obtidos em Eventos |
+| .epshop | troca event points |
+| .buffer | Buffer Mining, Fishing e Lumber |
 | .open_door | abre e fecha portas |
 | banker cheque $ | faz um cheque no valor $ |
 | bank balance | informa o total em dinheiro |
 | .where | informa suas coordenadas |
+| .spells| informações sobre spells |
+| .zerarkills | pode ser utilizado 1x por char |
+| .gateconf | ativa ou desativa config. gates |
+| .gateoptions| config. para entrar em gates |
+| .stats | mostra fame, karma e kills |
+| .minhaguild |  |
+| .gc msg | mensagem para guilda |
+| .gonline | coordenadas e região dos amigos da guild |
+| .gon | coordenadas dos amigos da guild |
+| .recall página,posição | recall pelo Rune Book |
+| .gate página,posição | gate pelo Rune Book |
+| .recall set | escolher Rune Book principal |
+| .gate set| escolher Rune Book principal |
+
 
 ### Comandos utilizados dentro de casas
 
