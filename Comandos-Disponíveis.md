@@ -24,7 +24,6 @@
 
 | Comando       | Função          |
 | ------------- |:-------------:|
-| bank | abre o banco |
 | foreward | navega para frente |
 | back | navega para trás |
 | left | navega para esquerda |
