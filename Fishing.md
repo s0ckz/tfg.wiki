@@ -38,9 +38,9 @@ if not @findobject 'comida'
   headmsg 'Selecione uma comida'
   promptalias 'comida'
 endif
-if not @findobject 'container'
+if not @findobject 'containerdobarco'
   headmsg 'Selecione o container do barco'
-  promptalias 'container'
+  promptalias 'containerdobarco'
 endif
 if skill 'fishing' < 70
   while not @injournal 'There are no fish'
@@ -92,7 +92,7 @@ if skill 'fishing' < 70
   pause 3000
   @clearjournal
   while @findtype '0x97a' '0' 'backpack'
-    moveitem! 'found' 'container'
+    moveitem! 'found' 'containerdobarco'
     pause 400
   endwhile
 else
