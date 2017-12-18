@@ -21,4 +21,4 @@
 | turn left | vira o barco para esquerda |
 | turn right | vira o barco para direita |
 | stop | para a navegação |
-| spell recal na chave | te leva ao barco |
+| spell recall na chave | te leva ao barco |
