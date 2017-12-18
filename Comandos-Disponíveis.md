@@ -6,8 +6,9 @@
 | .vipshop | menu [[Área VIP TFG]] |
 | .myrank | ranking PvP e PvM |
 | .open_door | abre e fecha portas |
-| .invis | toma poção invisibility |
 | banker cheque $ | faz um cheque no valor $ |
+| banke balance | informa o total em dinheiro |
+| .where | informa suas coordenadas |
 
 ### Comandos utilizados dentro de casas
 
