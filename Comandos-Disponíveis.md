@@ -54,7 +54,7 @@
 | back | navega para trás |
 | left | navega para esquerda |
 | right | navega para direita |
-| turn left | vira o barco para esquerda |
-| turn right | vira o barco para direita |
+| turn left | gira o barco para esquerda |
+| turn right | gira o barco para direita |
 | stop | para a navegação |
 | spell recall na chave | te leva ao barco |
