@@ -100,7 +100,7 @@ if skill 'fishing' < 70
     pause 400
   endwhile
 else
-  headmsg 'Fishing complete!'
+  headmsg 'Utilize Power Scrolls!'
   stop
 endif
 ```
