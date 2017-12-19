@@ -49,7 +49,7 @@
 | .manaboost | tomar poção mana boost |
 | .refilling | tomar poção refilling |
 | .inv | tomar poção invisibility |
-| .fs | utilizar scroll flamestrike |
+| .fs | utilizar scroll flame strike |
 | .cl | utilizar scroll chain lightning |
 
 
