@@ -22,3 +22,5 @@ if skill 'alchemy' < 70.1
   endfor
 endif
 ```
+
+* Coloque na mochila apenas o reagente nightshade, empty bottles e o mortar.
