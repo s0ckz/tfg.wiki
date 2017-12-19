@@ -19,6 +19,9 @@ if skill 'carpentry' < 70.1
   @automenu '' 'board'
   pause '2800'
   endfor
+else
+  headmsg 'Utilize Power Scrolls!'
+  stop
 endif
 ```
 ou
@@ -35,5 +38,8 @@ if skill 'carpentry' < 70.1
   @automenu '' 'blank scroll' 'blank scroll' 'blank scroll'
   pause '3000'
   endfor
+else
+  headmsg 'Utilize Power Scrolls!'
+  stop
 endif
 ```
