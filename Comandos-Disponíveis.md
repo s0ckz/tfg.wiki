@@ -34,6 +34,24 @@
 | .reply | responder um pm |
 | .private | não mandar e não responder mensagens |
 
+### Comandos de ação e PvP ou PvM
+
+| Comando       | Função          |
+| ------------- |:-------------:|
+| .strip | tirar as roupas |
+| .armorunequip | tirar toda a armadura |
+| .bandage | utilizar bandage |
+| .totalmana | tomar poção total mana |
+| .gheal | tomar poção greater heal |
+| .refresh | tomar poção total refresh |
+| .gcure| tomar poção greater cure |
+| .lifeboost | tomar poção life boost |
+| .manaboost | tomar poção mana boost |
+| .refilling | tomar poção refilling |
+| .inv | tomar poção invisibility |
+| .fs | utilizar scroll flamestrike |
+| .cl | utilizar scroll chain lightning |
+
 
 ### Comandos utilizados dentro de casas
 
