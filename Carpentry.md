@@ -8,14 +8,32 @@
 ### Macro simples para subir a Skill até 70.1 no UO Steam
 
 ```
-usetype! '0x1034'  //saw
-@automenu '' 'board'
-pause '2800'
+if not @findobject 'comida'
+  headmsg 'Selecione uma comida'
+  promptalias 'comida'
+endif
+useobject 'comida'
+if skill 'carpentry' < 70.1
+  for 20
+  usetype! '0x1034'  //saw
+  @automenu '' 'board'
+  pause '2800'
+  endfor
+endif
 ```
 ou
 
 ```
-usetype! '0x1034'  //saw
-@automenu '' 'blank scroll' 'blank scroll' 'blank scroll'
-pause '3000'
+if not @findobject 'comida'
+  headmsg 'Selecione uma comida'
+  promptalias 'comida'
+endif
+useobject 'comida'
+if skill 'carpentry' < 70.1
+  for 20
+  usetype! '0x1034'  //saw
+  @automenu '' 'blank scroll' 'blank scroll' 'blank scroll'
+  pause '3000'
+  endfor
+endif
 ```
