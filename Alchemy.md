@@ -9,7 +9,16 @@
 ### Macro simples para subir a Skill até 70.1 no UO Steam
 
 ```
-usetype! '0xf87'  //nightshade
-@automenu '' 'Lesser Poison'
-pause '2500'
+if not @findobject 'comida'
+  headmsg 'Selecione uma comida'
+  promptalias 'comida'
+endif
+useobject 'comida'
+if skill 'alchemy' < 70.1
+  for 20
+    usetype! '0xf87' //nightshade
+    @automenu '' 'Lesser Poison'
+    pause '2800'
+  endfor
+endif
 ```
