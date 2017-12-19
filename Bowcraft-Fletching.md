@@ -9,7 +9,23 @@
 ### Macro simples para subir a Skill até 70.1 no UO Steam
 
 ```
-usetype! '0x1bd4'  //shafts ou feather
-@automenu '' 'arrow'
-pause '3000'
+if not @findobject 'comida'
+  headmsg 'Selecione uma comida'
+  promptalias 'comida'
+endif
+if not @findobject 'penas'
+  headmsg 'Selecione as penas'
+  promptalias 'penas'
+endif
+useobject! 'comida'
+if skill 'bowcraft' < 70.1
+  for 20
+    useobject! 'penas'
+    @automenu '' 'arrow'
+    pause '3000'
+  endfor
+else
+  headmsg 'Utilize Power Scrolls!'
+  stop
+endif
 ```
