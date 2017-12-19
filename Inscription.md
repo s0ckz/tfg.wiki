@@ -46,11 +46,14 @@ if skill 'inscription' < 70
   useobject! 'blankscrolls'
   @automenu '' 'Magic Arrow'
   pause '3000'
-endif
-while @findtype '0x1f32' '0' 'backpack'
+  while @findtype '0x1f32' '0' 'backpack'
   moveitem! 'found' 'scrollcontainer'
   pause 400
-endwhile
+  endwhile
+else
+  headmsg 'Utilize Power Scrolls!'
+  stop
+endif
 ```
 
 * O macro funciona fazendo scrolls de Magic Arrow até a mana chegar em 10 pts, quando então começa a meditar. De certa forma irá subir a skill [[Meditation]] também. Enquanto as scrolls são feitas, vão sendo colocadas no container.
