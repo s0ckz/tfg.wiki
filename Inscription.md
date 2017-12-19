@@ -42,7 +42,7 @@ if mana <= 10
   while not mana == maxmana
   endwhile
 endif
-if skill 'inscription' < 70
+if skill 'inscription' < 70.1
   useobject! 'blankscrolls'
   @automenu '' 'Magic Arrow'
   pause '3000'
