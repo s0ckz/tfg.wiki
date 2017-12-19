@@ -13,11 +13,15 @@
 ### Macro para subir a Skill até 70.1 no UO Steam
 
 ```
+if not @findobject 'comida'
+  headmsg 'Selecione uma comida'
+  promptalias 'comida'
+endif
 if @injournal 'aceita voce' 'system'
   pause 500
   msg 'all release'
   pause 500
-  usetype '0x97b' //comida
+  useobject 'comida'
   pause 200
   @clearjournal
 else
