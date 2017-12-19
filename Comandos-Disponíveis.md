@@ -17,7 +17,7 @@
 | .gateconf | ativa ou desativa config. gates |
 | .gateoptions| config. para entrar em gates |
 | .stats | mostra fame, karma e kills |
-| .minhaguild |  |
+| .minhaguild | informações da guild |
 | .gc msg | mensagem para guilda |
 | .gonline | coordenadas e região dos amigos da guild |
 | .gon | coordenadas dos amigos da guild |
