@@ -20,6 +20,9 @@ if skill 'alchemy' < 70.1
     @automenu '' 'Lesser Poison'
     pause '2800'
   endfor
+  else
+  headmsg 'Utilize Power Scrolls!'
+  stop
 endif
 ```
 
