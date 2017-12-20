@@ -10,7 +10,7 @@
 1. [[Animal Taming]]
 1. [[Blacksmithy]]
 1. [[Cartography]]
-1. [[Bowcraft]]
+1. [[Bowcraft/Fletching]]
 1. [[Carpentry]]
 1. [[Cooking]]
 1. [[Fishing]]
