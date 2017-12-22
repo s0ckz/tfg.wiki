@@ -28,7 +28,20 @@ if skill 'tinkering' < 30.5
     endwhile
   endfor
 else
-  headmsg 'Utilize Power Scrolls!'
-  stop
+  if skill 'tinkering' 30.5 > 70.1
+    for 20
+      usetype! '0x1ebc'
+      @automenu '' 'Parts' 'Parts' 'clock parts'
+      pause '3000'
+      while @findtype '0x1053' '0' 'backpack'
+        moveitem! 'found' 'containertink'
+        pause 400
+      endwhile
+    endfor
+  else
+    headmsg 'Utilize Power Scrolls!'
+    stop
+  endif
 endif
+
 ```
