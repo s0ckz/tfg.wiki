@@ -1,6 +1,7 @@
 * O sistema de tesouros funciona normalmente, utilizando as skills [[Cartography]] para ler os mapas e [[Mining]] para escavação;
 * Para escavar o tesouro é preciso de uma pá especial chamada Copper Alloy Shovel, feita com a skill [[Tinkering]];
 * Se o player não possuir a skill necessária tanto para decifrar quanto para escavar, podem ser utilizados ítens especiais que aumentam temporariamente cada skill;
+* Quanto maior o level do mapa, mais difíceis são os monstros que protegem o tesouro;
 * Veja abaixo a tabela com os requisitos para cada tipo de mapa.
 
 
