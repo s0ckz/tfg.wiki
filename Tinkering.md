@@ -7,6 +7,14 @@
 
 ### Macro simples para subir a Skill até 70.1 no UO Steam
 
+#### Instruções do macro:
+
+* Rode o macro em um local seguro com um baú no chão;
+* Tenha na mochila: iron ingots, tinker tools e comida;
+* Posição ideal como na imagem:
+
+![inscript](https://user-images.githubusercontent.com/34516062/34085613-91ba53c8-e37a-11e7-964c-79096d07fa58.jpg)
+
 ```
 if not @findobject 'comida'
   headmsg 'Selecione uma comida'
