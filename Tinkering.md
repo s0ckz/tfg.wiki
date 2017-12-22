@@ -36,7 +36,7 @@ if skill 'tinkering' < 30.6
     endwhile
   endfor
 else
-  if skill 'tinkering' < 70.2
+  if skill 'tinkering' < 70.1
     for 20
       usetype! '0x1ebc'
       @automenu '' 'Parts' 'Parts' 'clock parts'
