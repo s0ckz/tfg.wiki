@@ -1,6 +1,6 @@
 ### HO HO HO, O EVENTO DE CHRISTMAS NIGHTMARE 2017 CHEGOU 
 
-* Monstros espalhados pelo mundo nas cores roxa e laranja - eles são 20% mais fortes - cuidado; 
+* Monstros espalhados pelo mundo na cor vermelha - eles são 20% mais fortes - cuidado; 
 * Mais fortes significa mais grana ! 
 * Possibilidades de drop: dye tubes com essas cores exclusivas title deeds, presentes e itens diversos como deeds, máscaras etc e também uma árvore de natal ; 
 * Christmas Nightmare 2017 Title Deeds: colocam uma tag acima do seu nick com o nome de um personagem característico do Natal. São 16 diferentes, colecione todos! 
