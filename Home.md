@@ -6,6 +6,7 @@ Aqui você encontrará informações cruciais para curtir o shard da melhor form
 
 * [[Criando sua Conta na TFG Shard]]
 * [[Começando a Jogar]]
+* [[UOSteam]] auxiliar de jogo
 * [[Perguntas Frequentes (FAQ)]]
 * [[Comandos Disponíveis]]
 * [[Skills]]
@@ -21,3 +22,4 @@ Aqui você encontrará informações cruciais para curtir o shard da melhor form
 * [[Quests]]
 * [[Sistema de Caça a Tesouros]]
 * [[Área VIP TFG]]
+* [[Ítens Especiais]]
