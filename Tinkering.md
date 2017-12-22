@@ -25,7 +25,7 @@ if not @findobject 'containertink'
   promptalias 'containertink'
 endif
 useobject 'comida'
-if skill 'tinkering' < 30.5
+if skill 'tinkering' < 30.6
   for 20
     usetype! '0x1ebc'
     @automenu '' 'Parts' 'Parts' 'gears'
@@ -36,12 +36,12 @@ if skill 'tinkering' < 30.5
     endwhile
   endfor
 else
-  if skill 'tinkering' 30.5 => 70.1
+  if skill 'tinkering' < 70.2
     for 20
       usetype! '0x1ebc'
       @automenu '' 'Parts' 'Parts' 'clock parts'
       pause '3000'
-      while @findtype '0x1053' '0' 'backpack'
+      while @findtype '0x104f' '0' 'backpack'
         moveitem! 'found' 'containertink'
         pause 400
       endwhile
@@ -51,5 +51,6 @@ else
     stop
   endif
 endif
+
 
 ```
