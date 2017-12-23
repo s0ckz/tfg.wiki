@@ -1,6 +1,7 @@
 ### Funções
 
 * Esta Skill é necessária para decifrar mapas do tesouro;
+* Consulto o [[Sistema de Caça a Tesouros]];
 * Cartography é uma [[Worker Skill]], ou seja, sobe até 70.1 com macro, até 95.1 com [[Power Scrolls]] e até 100.1 com [[Recipe Scrolls]].
 
 ### Macro para subir a Skill até 70.1 no UO Steam
