@@ -26,5 +26,8 @@
 * Na direita marque preferencialmente as opções _**Warm amount below 5**_, _**Highlight spell reagents on cast**_, _**Display image with counters**_, _**Use notoriery hue on $name**_ e _**Draw status bar outline**_;
 * em Shortcuts, você pode selecionar o que quer aparece e clicar em Insert ou apenas digitar os códigos no campo de texto abaixo;
 * Exemplo de códigos de uma Title Bar customizada:
+```
+UO - $name   $criminaltimer $statusbar - $hits/$mana/$stam  Weight: $weight/$maxweight    %cntr-14 %cntr %cntr-2 %cntr-3 %cntr-4 %cntr-5 %cntr-6 %cntr-7 %cntr-8 %cntr-12 %cntr-13 %cntr-9 %cntr-10 %cntr-11
+```
+![uos5](https://user-images.githubusercontent.com/34516062/34359547-0df1cacc-ea40-11e7-9134-c53dbe75af3e.jpg)
 
-```UO - $name   $criminaltimer $statusbar - $hits/$mana/$stam  Weight: $weight/$maxweight    %cntr-14 %cntr %cntr-2 %cntr-3 %cntr-4 %cntr-5 %cntr-6 %cntr-7 %cntr-8 %cntr-12 %cntr-13 %cntr-9 %cntr-10 %cntr-11```
