@@ -16,7 +16,7 @@
 ![uos0](https://user-images.githubusercontent.com/34516062/34343785-860d3b32-e9c2-11e7-8b36-8787453d5d70.jpg)
 
 * Uma vez logado, na aba _**General**_ vai ter as seguintes funções
-* Filters: filtros do jogo, marque preferencialmente _**Light**_, _**Weathers **_e _**Death**_
+* Filters: filtros do jogo, marque preferencialmente _**Light**_, _**Weathers**_ e _**Death**_
 
 ![uos1](https://user-images.githubusercontent.com/34516062/34343786-8916514c-e9c2-11e7-845f-c8505fed9d81.jpg)
 
