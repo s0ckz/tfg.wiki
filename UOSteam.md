@@ -51,6 +51,6 @@ UO - $name   $criminaltimer $statusbar - $hits/$mana/$stam  Weight: $weight/$max
 
 ![uos8](https://user-images.githubusercontent.com/34516062/34366647-eeeeee16-ea85-11e7-82a4-8ee1158b050b.jpg)
 
-#### Caso tenha alguma dúvida sobre a sintaxe e linguagem de programação do UOSteam consulte o [Scripting Documentation](https://github.com/s0ckz/tfg/files/1566193/uosteam_doc.pdf)
+* Caso tenha alguma dúvida sobre a sintaxe e linguagem de programação do UOSteam consulte o [Scripting Documentation](https://github.com/s0ckz/tfg/files/1566193/uosteam_doc.pdf)
 
  
