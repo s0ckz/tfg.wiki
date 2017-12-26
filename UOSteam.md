@@ -1,14 +1,14 @@
 * UOSteam é um assistente para facilitar o jogo com uma infinidade de funções;
 * Faça o download do [instalador](http://uos-update.github.io/UOS_Latest.exe) no site da TFG;
 
-* Após instalar no seu computador, vá até a pasta raiz do UOS, clique o botão direito no executável (UOS.exe), vá em propriedades > Compatibilidade > Modo de compatibilidade e marque a opção Windows 7;
-* Em seguida marque a opção "Executar este programa como administrador" na mesma aba;
+* Após instalar no seu computador, vá até a pasta raiz do UOS, clique o botão direito no executável (UOS.exe), vá em _**propriedades > Compatibilidade > Modo de compatibilidade**_ e marque a opção Windows 7;
+* Em seguida marque a opção "_**Executar este programa como administrador**_" na mesma aba;
 
 ![uos](https://user-images.githubusercontent.com/34516062/34343784-815d546e-e9c2-11e7-8447-5ea0b2111c36.jpg)
 
 * Ao executar o UOS vai ser iniciado o Launcher;
 * Na sessão Client Options selecione o **_client_5.0.9.1.exe_** na pasta de instalação do UO;
-* Marque a opção Remove encryption;
+* Marque a opção _**Remove encryption**_;
 * Na sessão Ultima Online selecione a pasta raiz do UO;
 * Na sessão Shard, preencha com o endereço da TFG **_uo.tfg.com.br_** Port **_2593_**;
 * Clique em Start;
@@ -16,13 +16,13 @@
 ![uos0](https://user-images.githubusercontent.com/34516062/34343785-860d3b32-e9c2-11e7-8b36-8787453d5d70.jpg)
 
 * Uma vez logado, na aba _**General**_ vai ter as seguintes funções
-* Filters: filtros do jogo, marque preferencialmente Light, Weathers e Death
+* Filters: filtros do jogo, marque preferencialmente _**Light**_, _**Weathers **_e _**Death**_
 
 ![uos1](https://user-images.githubusercontent.com/34516062/34343786-8916514c-e9c2-11e7-845f-c8505fed9d81.jpg)
 
 * A maioria das funções das abas são intuitivas, basta marcar ou desmarcar de acordo com sua preferência;
-* Na aba Options > Title Bar pode ser configurado a exibição de itens na barra de títulos do UO como reagente, poções, etc.
-* Selecione a opção Custom title bar mode: Graphic
+* Na aba _**Options > Title Bar**_ pode ser configurado a exibição de itens na barra de títulos do UO como reagente, poções, etc.
+* Selecione a opção _**Custom title bar mode: Graphic**_
 * Na direita marque preferencialmente as opções _**Warm amount below 5**_, _**Highlight spell reagents on cast**_, _**Display image with counters**_, _**Use notoriery hue on $name**_ e _**Draw status bar outline**_;
 * em Shortcuts, você pode selecionar o que quer aparece e clicar em Insert ou apenas digitar os códigos no campo de texto abaixo;
 * Exemplo de códigos de uma Title Bar customizada:
@@ -32,7 +32,7 @@ UO - $name   $criminaltimer $statusbar - $hits/$mana/$stam  Weight: $weight/$max
 ![uos5](https://user-images.githubusercontent.com/34516062/34359641-d5c4d0a8-ea40-11e7-9a8d-3b5135925679.jpg)
 
 * Os códigos que começam com $ são reconhecidos automaticamente;
-* Os códigos %cntr são os respectivos objetos inseridos na aba Agents > Counters
+* Os códigos %cntr são os respectivos objetos inseridos na aba _**Agents > Counters**_
 
 ![uos6](https://user-images.githubusercontent.com/34516062/34359646-d9049208-ea40-11e7-8754-4d7b170c78c5.jpg)
 
