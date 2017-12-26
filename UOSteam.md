@@ -15,3 +15,15 @@
 
 ![uos0](https://user-images.githubusercontent.com/34516062/34343785-860d3b32-e9c2-11e7-8b36-8787453d5d70.jpg)
 
+* Uma vez logado, na aba _**General**_ vai ter as seguintes funções
+* Filters: filtros do jogo, marque preferencialmente Light, Weathers e Death
+
+![uos1](https://user-images.githubusercontent.com/34516062/34343786-8916514c-e9c2-11e7-845f-c8505fed9d81.jpg)
+
+* A maioria das funções das abas são intuitivas, basta marcar ou desmarcar de acordo com sua preferência;
+* Na aba Options > Title Bar pode ser configurado a exibição de itens na barra de títulos do UO como reagente, poções, etc.
+* Selecione a opção Custom title bar mode: Graphic
+* Na direita marque preferencialmente as opções _**Warm amount below 5**_, _**Highlight spell reagents on cast**_, _**Display image with counters**_, _**Use notoriery hue on $name**_ e _**Draw status bar outline**_;
+* em Shortcuts, você pode selecionar o que quer aparece e clicar em Insert ou apenas digitar os códigos no campo de texto abaixo;
+* Exemplo de códigos de uma Title Bar customizada:
+`UO - $name   $criminaltimer $statusbar - $hits/$mana/$stam  Weight: $weight/$maxweight    %cntr-14 %cntr %cntr-2 %cntr-3 %cntr-4 %cntr-5 %cntr-6 %cntr-7 %cntr-8 %cntr-12 %cntr-13 %cntr-9 %cntr-10 %cntr-11`
