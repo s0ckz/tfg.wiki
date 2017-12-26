@@ -49,7 +49,7 @@ UO - $name   $criminaltimer $statusbar - $hits/$mana/$stam  Weight: $weight/$max
 * Consulte a página das [[Skills]] e verifique os macros disponíveis para cada uma;
 * Outra funcionalidade importante é a função _**Record**_, que grava as ações do UO, facilitando a criação de macros;
 
-![uos8](https://user-images.githubusercontent.com/34516062/34366647-eeeeee16-ea85-11e7-82a4-8ee1158b050b.jpg)
+![uos8](https://user-images.githubusercontent.com/34516062/34366743-847c5274-ea87-11e7-98c6-c83e94c0345c.jpg)
 
 * Caso tenha alguma dúvida sobre a sintaxe e linguagem de programação do UOSteam consulte o [Scripting Documentation](https://github.com/s0ckz/tfg/files/1566193/uosteam_doc.pdf)
 
