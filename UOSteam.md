@@ -29,5 +29,10 @@
 ```
 UO - $name   $criminaltimer $statusbar - $hits/$mana/$stam  Weight: $weight/$maxweight    %cntr-14 %cntr %cntr-2 %cntr-3 %cntr-4 %cntr-5 %cntr-6 %cntr-7 %cntr-8 %cntr-12 %cntr-13 %cntr-9 %cntr-10 %cntr-11
 ```
-![uos5](https://user-images.githubusercontent.com/34516062/34359547-0df1cacc-ea40-11e7-9134-c53dbe75af3e.jpg)
+![uos5](https://user-images.githubusercontent.com/34516062/34359641-d5c4d0a8-ea40-11e7-9a8d-3b5135925679.jpg)
+
+* Os códigos que começam com $ são reconhecidos automaticamente;
+* Os códigos %cntr são os respectivos objetos inseridos na aba Agents > Counters
+
+![uos6](https://user-images.githubusercontent.com/34516062/34359646-d9049208-ea40-11e7-8754-4d7b170c78c5.jpg)
 
