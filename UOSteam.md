@@ -41,3 +41,16 @@ UO - $name   $criminaltimer $statusbar - $hits/$mana/$stam  Weight: $weight/$max
 
 ![uos7](https://user-images.githubusercontent.com/34516062/34366436-8d6be430-ea82-11e7-8988-d3e50f57c953.jpg)
 
+* Na aba _**Macros**_ é onde são adicionados os macros para subir skill e também para controlar ações do jogo;
+* É possível fazer muitos atalhos na aba _**Hotkeys**_, porém utilizar os macros vai te dar mais opções de configuração;
+* Basta clicar no botão _**New**_, dar um nome ao macro, e copiar ou escrever o script. Caso seja um macro para ser utilizado com uma tecla de atalho, pode-se associar a tecla ao lado na sessão _**Hotkey**_;
+* Sempre que fizer qualquer alteração no macro clique no botão _**Save**_;
+* Não esqueça de marcar a opção _**Loop**_ caso seja um macro de repetição;
+* Consulte a página das [[Skills]] e verifique os macros disponíveis para cada uma;
+* Outra funcionalidade importante é a função _**Record**_, que grava as ações do UO, facilitando a criação de macros;
+
+![uos8](https://user-images.githubusercontent.com/34516062/34366647-eeeeee16-ea85-11e7-82a4-8ee1158b050b.jpg)
+
+### Caso tenha alguma dúvida sobre a sintaxe e linguagem de programação do UOSteam consulte o [Scripting Documentation]([uosteam_doc.pdf](https://github.com/s0ckz/tfg/files/1566193/uosteam_doc.pdf))
+
+ 
