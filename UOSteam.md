@@ -24,11 +24,12 @@
 * Na aba _**Options > Title Bar**_ pode ser configurado a exibição de itens na barra de títulos do UO como reagente, poções, etc.
 * Selecione a opção _**Custom title bar mode: Graphic**_
 * Na direita marque preferencialmente as opções _**Warm amount below 5**_, _**Highlight spell reagents on cast**_, _**Display image with counters**_, _**Use notoriery hue on $name**_ e _**Draw status bar outline**_;
-* em Shortcuts, você pode selecionar o que quer aparece e clicar em Insert ou apenas digitar os códigos no campo de texto abaixo;
+* Em Shortcuts, você pode selecionar o que quer aparecer e clicar em Insert ou apenas digitar os códigos no campo de texto abaixo;
 * Exemplo de códigos de uma Title Bar customizada:
 ```
 UO - $name   $criminaltimer $statusbar - $hits/$mana/$stam  Weight: $weight/$maxweight    %cntr-14 %cntr %cntr-2 %cntr-3 %cntr-4 %cntr-5 %cntr-6 %cntr-7 %cntr-8 %cntr-12 %cntr-13 %cntr-9 %cntr-10 %cntr-11
 ```
+
 ![uos5](https://user-images.githubusercontent.com/34516062/34359641-d5c4d0a8-ea40-11e7-9a8d-3b5135925679.jpg)
 
 * Os códigos que começam com $ são reconhecidos automaticamente;
