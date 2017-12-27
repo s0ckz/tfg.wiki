@@ -38,7 +38,8 @@ UO - $name   $criminaltimer $statusbar - $hits/$mana/$stam  Weight: $weight/$max
 ![uos6](https://user-images.githubusercontent.com/34516062/34359646-d9049208-ea40-11e7-8754-4d7b170c78c5.jpg)
 
 * Na aba _**Options > Spell Grid**_ é possível configurar e organizar as magias do spell book na tela do uo;
-* Clique em _**New**_ para criar um Profile e ao lado em _**Spells > Magery**_ selecione as magias que desejar.
+* Clique em _**New**_ para criar um Profile e ao lado em _**Spells > Magery**_ selecione as magias que desejar;
+* Role as duas barras deslizantes para ajustar a posição na tela.
 
 ![uos7](https://user-images.githubusercontent.com/34516062/34366436-8d6be430-ea82-11e7-8988-d3e50f57c953.jpg)
 
