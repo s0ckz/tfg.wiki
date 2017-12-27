@@ -17,7 +17,7 @@
 5 - Magical Fish
 ```
 
-### Macro simples para subir a Skill até 70.1 no UO Steam
+### Macro para subir a Skill até 70.1 no UO Steam
 
 #### Instruções do macro:
 
