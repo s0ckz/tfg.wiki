@@ -20,7 +20,7 @@ for 20
   pause 2000
 enfor
   else
-    headmsg 'Utilize Power Scrolls!'
+    headmsg 'Macro concluido!'
     stop
   endif
 endwhile
