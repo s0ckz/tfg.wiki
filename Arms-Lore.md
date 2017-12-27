@@ -7,9 +7,16 @@
 
 ```
 if not @findobject 'arma-arms-lore'
+  headmsg 'Selecione uma arma'
   promptalias 'arma-arms-lore'
 endif
+if not @findobject 'comida'
+  headmsg 'Selecione uma comida'
+  promptalias 'comida'
+endif
 while not dead
+useobject 'comida'
+if skill 'arms lore' < 100.1
   warmode 'off'
   msg 'guards'
   autotargetobject 'arma-arms-lore'
@@ -21,5 +28,9 @@ while not dead
     endif
     pause 100
   endfor
+  else
+    headmsg 'Macro concluido!'
+    stop
+endif
 endwhile
 ```
