@@ -7,7 +7,12 @@
 ### Macro para UO Steam
 
 ```
+if not @findobject 'comida'
+  headmsg 'Selecione uma comida'
+  promptalias 'comida'
+endif
 while not dead
+useobject 'comida'
 if skill 'anatomy' < 100.1
   warmode 'off'
   msg 'guards'
@@ -21,7 +26,7 @@ if skill 'anatomy' < 100.1
     pause 100
   endfor
 else
-    headmsg 'Utilize Power Scrolls!'
+    headmsg 'Macro concluido!'
     stop
 endif
 endwhile
