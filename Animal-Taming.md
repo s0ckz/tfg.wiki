@@ -17,6 +17,7 @@ if not @findobject 'comida'
   headmsg 'Selecione uma comida'
   promptalias 'comida'
 endif
+if skill 'animal taming' < 70.1
 if @injournal 'aceita voce' 'system'
   pause 500
   msg 'all release'
@@ -30,6 +31,10 @@ else
   waitfortarget 15000
   target! 'last'
   pause 6000
+endif
+else
+  headmsg 'Utilize Power Scrolls!'
+  stop
 endif
 ```
 
