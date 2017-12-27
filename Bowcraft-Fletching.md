@@ -6,7 +6,7 @@
 * É possível fazer reparos em bows fabricadas que estejam danificadas;
 * Bowcraft/Fletching é uma [[Worker Skill]], ou seja, sobe até 70.1 com macro, até 95.1 com [[Power Scrolls]] e até 100.1 com [[Recipe Scrolls]].
 
-### Macro simples para subir a Skill até 70.1 no UO Steam
+### Macro para subir a Skill até 70.1 no UO Steam
 
 ```
 if skill 'bowcraft' < 70.1
