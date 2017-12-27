@@ -105,4 +105,4 @@ else
 endif
 ```
 
-* O macro funciona de maneira simples, pesca em quatro pontos distintos por 2x, come comida, pega a faca e corta os 4 tipos de peixes mais comuns, anda um pouco com o barco para frente, guarda todos os peixes cortados no container do barco e continua pescando.
+* O macro funciona pescando em quatro pontos distintos por 2x, come comida, pega a faca e corta os 4 tipos de peixes mais comuns, anda um pouco com o barco para frente, guarda todos os peixes cortados no container do barco e continua pescando.
