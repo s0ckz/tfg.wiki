@@ -36,5 +36,6 @@ if skill 'poisoning' < 70.1
   endif
 else
   headmsg 'Utilize Power Scrolls!'
+  stop
 endif
 ```
