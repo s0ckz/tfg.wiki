@@ -15,8 +15,8 @@
 1 - Iron
 2 - Ceramic
 3 - Rusty
-4 - Dull Copper
-5 - Old Copper
+4 - Old Copper
+5 - Dull Copper
 6 - Copper
 7 - Bronze
 8 - Shadow
@@ -25,7 +25,7 @@
 11 - Silver
 12 - Valorite
 13 - Verite
-14 - Golden
+14 - Gold
 15 - Blood Rock
 16 - Black Rock
 17 - Mytheril
