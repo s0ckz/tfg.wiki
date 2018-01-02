@@ -56,7 +56,6 @@ if not @findobject 'comida'
 endif
 if skill 'tailoring' < 70.1
   useobject! 'comida'
-  for 10
     usetype '0xf9d'  //Sewing Kit
     waitfortarget 15000
     targettype! '0x175d'
@@ -66,7 +65,6 @@ if skill 'tailoring' < 70.1
     moveitem! 'found' 'containertailor'
     pause 400
   endwhile
-  endfor
 else
   headmsg 'Utilize Power Scrolls!'
   stop
