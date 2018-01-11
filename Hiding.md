@@ -10,11 +10,17 @@ if not @findobject 'comida'
   promptalias 'comida'
 endif
 while not dead
-useobject 'comida'
-for 20
-warmode 'off'
-useskill 'Hiding'
-pause 3500
-endfor
+  if skill 'hiding' < 100.1
+    useobject 'comida'
+    for 20
+      warmode 'off'
+      useskill 'Hiding'
+      pause 3500
+    endfor
+  else
+    headmsg 'Macro Finalizado!'
+    pause 3000
+    logoutbutton
+  endif
 endwhile
 ```
