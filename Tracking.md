@@ -13,13 +13,15 @@ endif
 if skill 'tracking' < 100.1
   useobject! 'comida'
   for 10
+    warmode 'off'
     useskill 'tracking'
-    @automenu '' 'Players'
-    pause 3200
+    @automenu '' '' '' ''
+    pause 3500
+    warmode 'on'
   endfor
 else
   headmsg 'Skill Completa!'
-  pause 5000
-  stop
+  pause 3000
+  logoutbutton
 endif
 ```
