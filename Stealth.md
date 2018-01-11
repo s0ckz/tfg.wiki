@@ -11,14 +11,24 @@ if not @findobject 'comida'
   headmsg 'Selecione uma comida'
   promptalias 'comida'
 endif
+if skill 'hiding' < 80.0
+  headmsg 'Macroar Hiding Primeiro!'
+  stop
+endif
 while not dead
-useobject 'comida'
-for 20
-warmode 'off'
-useskill 'Hiding'
-pause 3500
-useskill 'Stealth'
-pause 3500
-endfor
+  if skill 'stealth' < 100.1
+    useobject 'comida'
+    for 20
+      warmode 'off'
+      useskill 'Hiding'
+      pause 3500
+      useskill 'Stealth'
+      pause 3500
+    endfor
+  else
+    headmsg 'Macro Finalizado!'
+    pause 3000
+    logoutbutton
+  endif
 endwhile
 ```
