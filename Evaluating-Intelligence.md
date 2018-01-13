@@ -8,20 +8,13 @@
 ### Macro para UO Steam
 
 ```
-if not @findobject 'comida'
-  headmsg 'Selecione uma comida'
-  promptalias 'comida'
-endif
-useobject 'comida'
 while not dead
 if skill 'evaluating intelligence' < 100.1
-for 20
   warmode 'off'
   useskill 'Evaluating Intelligence'
   waitfortarget 15000
   target! 'self'
   pause 3000
-endfor
   else
     headmsg 'Macro concluido!'
     stop
