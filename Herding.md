@@ -15,12 +15,7 @@ if not @findobject 'crook'
   headmsg 'Selecione o crook'
   promptalias 'crook'
 endif
-if not @findobject 'comida'
-  headmsg 'Selecione uma comida'
-  promptalias 'comida'
-endif
 if skill 'herding' < 100.1
-  useobject 'comida'
   useobject 'crook'
   waitfortarget 1500
   target! 'animal'
