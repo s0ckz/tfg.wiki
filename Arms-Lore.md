@@ -10,12 +10,7 @@ if not @findobject 'arma-arms-lore'
   headmsg 'Selecione uma arma'
   promptalias 'arma-arms-lore'
 endif
-if not @findobject 'comida'
-  headmsg 'Selecione uma comida'
-  promptalias 'comida'
-endif
 while not dead
-useobject 'comida'
 if skill 'arms lore' < 100.1
   warmode 'off'
   msg 'guards'
