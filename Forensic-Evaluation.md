@@ -6,19 +6,12 @@
 ### Macro para UO Steam
 
 ```
-if not @findobject 'comida'
-  headmsg 'Selecione uma comida'
-  promptalias 'comida'
-endif
-useobject 'comida'
 while not dead
 if skill 'forensic evaluation' < 100.1
-for 20
   useskill 'Forensic Evaluation'
-  waitfortarget 1500
+  waitfortarget 15000
   target! 'last'
-  pause 2000
-endfor
+  pause 1300
   else
     headmsg 'Macro concluido!'
     stop
