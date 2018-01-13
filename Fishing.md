@@ -38,10 +38,6 @@ if not @findobject 'faca'
   headmsg 'Selecione uma faca'
   promptalias 'faca'
 endif
-if not @findobject 'comida'
-  headmsg 'Selecione uma comida'
-  promptalias 'comida'
-endif
 if not @findobject 'containerdobarco'
   headmsg 'Selecione o container do barco'
   promptalias 'containerdobarco'
@@ -71,8 +67,6 @@ if skill 'fishing' < 70
       endif
     endfor
   endwhile
-  useobject 'comida'
-  pause 500
   useobject 'faca'
   waitfortarget 15000
   targettype '0x9cd' // peixe marrom
@@ -105,4 +99,4 @@ else
 endif
 ```
 
-* O macro funciona pescando em quatro pontos distintos por 2x, come comida, pega a faca e corta os 4 tipos de peixes mais comuns, anda um pouco com o barco para frente, guarda todos os peixes cortados no container do barco e continua pescando.
+* O macro funciona pescando em quatro pontos distintos por 2x, pega a faca e corta os 4 tipos de peixes mais comuns, anda um pouco com o barco para frente, guarda todos os peixes cortados no container do barco e continua pescando.
