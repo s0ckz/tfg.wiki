@@ -17,6 +17,6 @@ if skill 'tracking' < 100.1
 else
   headmsg 'Skill Completa!'
   pause 3000
-  logoutbutton
+  stop
 endif
 ```
