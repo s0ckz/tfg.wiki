@@ -16,17 +16,11 @@
 ![inscript](https://user-images.githubusercontent.com/34516062/34085613-91ba53c8-e37a-11e7-964c-79096d07fa58.jpg)
 
 ```
-if not @findobject 'comida'
-  headmsg 'Selecione uma comida'
-  promptalias 'comida'
-endif
 if not @findobject 'containertink'
   headmsg 'Selecione um container'
   promptalias 'containertink'
 endif
-useobject 'comida'
 if skill 'tinkering' < 30.6
-  for 20
     usetype! '0x1ebc'
     @automenu '' 'Parts' 'Parts' 'gears'
     pause '3000'
@@ -34,10 +28,8 @@ if skill 'tinkering' < 30.6
       moveitem! 'found' 'containertink'
       pause 400
     endwhile
-  endfor
 else
   if skill 'tinkering' < 70.1
-    for 20
       usetype! '0x1ebc'
       @automenu '' 'Parts' 'Parts' 'clock parts'
       pause '3000'
@@ -45,7 +37,6 @@ else
         moveitem! 'found' 'containertink'
         pause 400
       endwhile
-    endfor
   else
     headmsg 'Utilize Power Scrolls!'
     stop
