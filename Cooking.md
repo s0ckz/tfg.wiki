@@ -8,11 +8,6 @@
 ### Macro para subir a Skill até 70.1 no UO Steam
 
 ```
-if not @findobject 'comida'
-  headmsg 'Selecione uma comida'
-  promptalias 'comida'
-endif
-useobject! 'comida'
 if skill 'cooking' < 70.1
   for 20
     usetype! '0x97f'
@@ -25,4 +20,3 @@ else
 endif
 ```
 * Macro de fishing cozinhando peixe cru fatiado. Esteja perto de um forno.
-* O Objeto selecionado "comida" é para comer durante o macro, escolha um alimento qualquer diferente do peixe fatiado para não ocorrer erros no macro.
