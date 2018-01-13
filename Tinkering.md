@@ -10,7 +10,7 @@
 #### Instruções do macro:
 
 * Rode o macro em um local seguro com um baú no chão;
-* Tenha na mochila: iron ingots, tinker tools e comida;
+* Tenha na mochila: iron ingots e tinker tools;
 * Posição ideal como na imagem:
 
 ![inscript](https://user-images.githubusercontent.com/34516062/34085613-91ba53c8-e37a-11e7-964c-79096d07fa58.jpg)
