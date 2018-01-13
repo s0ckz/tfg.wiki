@@ -10,7 +10,7 @@
 #### Instruções do macro:
 
 * Rode o macro em um local seguro com um baú no chão;
-* Tenha na mochila: blank scrolls, reagentes e comida;
+* Tenha na mochila: blank scrolls e reagentes;
 * Este macro especificamente faz scrolls de Magic Arrow que consome apenas Sulfurous Ash;
 * Posição ideal como na imagem:
 
@@ -22,17 +22,12 @@ if not @findobject 'blankscrolls'
   headmsg 'Selecione as blank scrolls'
   promptalias 'blankscrolls'
 endif
-if not @findobject 'comida'
-  headmsg 'Selecione uma comida'
-  promptalias 'comida'
-endif
 if not @findobject 'scrollcontainer'
   headmsg 'Selecione o container'
   promptalias 'scrollcontainer'
 endif
 if mana <= 10
   @clearjournal
-  useobject 'comida'
   pause 1000
   useskill 'meditation'
   pause 4000
