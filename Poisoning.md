@@ -14,10 +14,6 @@ if not @findobject 'poisoningarma'
   headmsg 'Selecione uma Arma'
   promptalias 'poisoningarma'
 endif
-if not @findobject 'comida'
-  headmsg 'Selecione uma comida'
-  promptalias 'comida'
-endif
 if skill 'poisoning' < 70.1
   @clearjournal
   useskill 'Poisoning'
@@ -27,8 +23,6 @@ if skill 'poisoning' < 70.1
   targettype! '0xf0e' '73' //lesser poison
   pause 3000
   if @injournal 'Voce aplicou' 'system'
-    useobject! 'comida'
-    pause 1000
     usetype! 0x1422 'any' 0x4011be18 //cloth box with antidote
     waitfortarget 15000
     target! 'poisoningarma'
