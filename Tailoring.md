@@ -50,12 +50,7 @@ if not @findobject 'containertailor'
   headmsg 'Selecione um container'
   promptalias 'containertailor'
 endif
-if not @findobject 'comida'
-  headmsg 'Selecione uma comida'
-  promptalias 'comida'
-endif
 if skill 'tailoring' < 70.1
-  useobject! 'comida'
     usetype '0xf9d'  //Sewing Kit
     waitfortarget 15000
     targettype! '0x175d'
