@@ -7,16 +7,13 @@
 
 ```
 if skill 'tracking' < 100.1
-  for 10
     warmode 'off'
     useskill 'tracking'
     @automenu '' '' '' ''
     pause 3500
     warmode 'on'
-  endfor
 else
   headmsg 'Skill Completa!'
-  pause 3000
   stop
 endif
 ```
