@@ -9,11 +9,6 @@
 ### Macro para subir a Skill até 70.1 no UO Steam
 
 ```
-if not @findobject 'comida'
-  headmsg 'Selecione uma comida'
-  promptalias 'comida'
-endif
-useobject 'comida'
 if skill 'blacksmithy' < 70.1
   for 20
     usetype! '0x1bef'
