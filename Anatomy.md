@@ -7,12 +7,7 @@
 ### Macro para UO Steam
 
 ```
-if not @findobject 'comida'
-  headmsg 'Selecione uma comida'
-  promptalias 'comida'
-endif
 while not dead
-useobject 'comida'
 if skill 'anatomy' < 100.1
   warmode 'off'
   msg 'guards'
