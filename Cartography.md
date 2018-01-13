@@ -11,13 +11,7 @@ if not @findobject 'lixeira'
   headmsg 'Selecione a lixeira'
   promptalias 'lixeira'
 endif
-if not @findobject 'comida'
-  headmsg 'Selecione uma comida'
-  promptalias 'comida'
-endif
-useobject 'comida'
 if skill 'cartography' < 70.1
-  for 20
     usetype! '0x14ed'
     pause '2800'
     while @findtype '0xe34' '48' 'backpack'
@@ -26,7 +20,6 @@ if skill 'cartography' < 70.1
       useobject 'lixeira'
       pause 400
     endwhile
-  endfor
 else
   headmsg 'Utilize Power Scrolls!'
   stop
