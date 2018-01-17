@@ -40,6 +40,7 @@
 | ------------- |:-------------:|
 | .strip | tirar as roupas |
 | .armorunequip | tirar toda a armadura |
+| .detail | ativa ou desativa mensagens da batalha |
 | .bandage | utilizar bandage |
 | .totalmana | tomar poção total mana |
 | .gheal | tomar poção greater heal |
