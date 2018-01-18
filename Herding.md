@@ -22,9 +22,9 @@ if skill 'herding' < 100.1
   pause 200
   waitfortarget 1500
   targettileoffset! 0 -2 0
-  pause 6000
+  pause 4000
   msg 'all come'
-  pause 3000
+  pause 1000
 else
   headmsg 'Skill Completa!'
   pause 3000
