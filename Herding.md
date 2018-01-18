@@ -27,7 +27,6 @@ if skill 'herding' < 100.1
   pause 1000
 else
   headmsg 'Skill Completa!'
-  pause 3000
   stop
 endif
 
