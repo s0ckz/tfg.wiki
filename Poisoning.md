@@ -1,7 +1,7 @@
 ### Funções
 
 * Esta Skill é necessária para aplicar veneno em armas;
-* É preciso utilizar uma poção de Poison Potion em uma arma cortante;
+* O veneno é aplicado apenas em armas cortantes;
 * Existe potions de Lesser Poison, Poison, Great Poison e Deadly Poison;
 * Poisoning é uma [[Worker Skill]], ou seja, sobe até 70.1 com macro, até 95.1 com [[Power Scrolls]] e até 100.1 com [[Recipe Scrolls]].
 
