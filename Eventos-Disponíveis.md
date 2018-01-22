@@ -7,10 +7,10 @@
 ![15gemas](https://user-images.githubusercontent.com/34516062/35225772-59a38cae-ff70-11e7-8f67-e64a7056f2f7.png)
 
 * Após juntar as diferentes 15 gemas magicas, você poderá trocá-las por uma das seguintes armas - terão mais no futuro:
-| ------------- |
-| Shield of The Defender (Lvl 1 - 15) = Terá como armadura base - Verite. No nível 15, terá armadura - para PVM - entre um escudo de Chaos/Order e um escudo de Adamantium. Para o PVP, ele sempre terá armadura de Verite | 
-| Bow of The Destroyer (Lvl 1 - 15) = Terá como dano base - Verite. No nível 15, terá dano - para PVM - de Bow de Vanquish. Para PVP, o dano dele permanece equivalente ao Bow de Verite |
-| Axe of The Slayer (Lvl 1 - 15)= Terá como dano base de armas Exceptional. No nível 15, terá dano - para PVM - de Axe de Vanquish. Para PVP, o dano dele permanece equivalente ao de Exceptional |
+
+* Shield of The Defender (Lvl 1 - 15) = Terá como armadura base - Verite. No nível 15, terá armadura - para PVM - entre um escudo de Chaos/Order e um escudo de Adamantium. Para o PVP, ele sempre terá armadura de Verite 
+* Bow of The Destroyer (Lvl 1 - 15) = Terá como dano base - Verite. No nível 15, terá dano - para PVM - de Bow de Vanquish. Para PVP, o dano dele permanece equivalente ao Bow de Verite
+* Axe of The Slayer (Lvl 1 - 15)= Terá como dano base de armas Exceptional. No nível 15, terá dano - para PVM - de Axe de Vanquish. Para PVP, o dano dele permanece equivalente ao de Exceptional
 * Os itens só terão seus respectivos bônus em PVM; 
 * Sistema de level nas armas: a arma será adquirida como Lvl 1 e subira de Lvl ao matar monstros - o bônus subirá proporcionalmente ao seu level; 
 * Os itens precisarão ser reparadas periodicamente - custará gemas + ingot - não será caro para manter; 
