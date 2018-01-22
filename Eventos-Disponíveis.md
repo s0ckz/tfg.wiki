@@ -1,12 +1,20 @@
-### HO HO HO, O EVENTO DE CHRISTMAS NIGHTMARE 2017 CHEGOU 
+### Evento Monstro do Mês no Ar!
 
-* Monstros espalhados pelo mundo na cor vermelha - eles são 20% mais fortes - cuidado; 
-* Mais fortes significa mais grana ! 
-* Possibilidades de drop: dye tubes com essas cores exclusivas title deeds, presentes e itens diversos como deeds, máscaras etc e também uma árvore de natal ; 
-* Christmas Nightmare 2017 Title Deeds: colocam uma tag acima do seu nick com o nome de um personagem característico do Natal. São 16 diferentes, colecione todos! 
-* Duração: até o final do mês; 
-* Quer saber quantos monstros matou? Digite .score_christmas_nightmare_2017 
-* Quer tirar o seu título? Digite .remove_title_christmas_nightmare_2017 
-* Os que matarem mais monstros ao final do evento terão uma premiação especial!
+* Monstro do Mês de Janeiro / 2017: Ettins & Ettin Lords; 
+* Drops possíveis: Gemas Mágicas, Paragon Ethereal Mount Talisman, Deed Ethereal Mount, Panos True, Mapas do Tesouro Level 4 / 5, Power Scrolls;
+* Gemas Mágicas: Junte as 15 possíveis! Você poderá trocá-la por itens que o ajudarão bastante in-game.
 
-![natal](https://user-images.githubusercontent.com/34516062/34298209-bc57144a-e703-11e7-86bf-4da96135bbb0.jpg)
+![15gemas](https://user-images.githubusercontent.com/34516062/35225772-59a38cae-ff70-11e7-8f67-e64a7056f2f7.png)
+
+* Após juntar as diferentes 15 gemas magicas, você poderá trocá-las por uma das seguintes armas - terão mais no futuro: 
+Shield of The Defender (Lvl 1 - 15) = Terá como armadura base - Verite. No nível 15, terá armadura - para PVM - entre um escudo de Chaos/Order e um escudo de Adamantium. Para o PVP, ele sempre terá armadura de Verite; 
+Bow of The Destroyer (Lvl 1 - 15) = Terá como dano base - Verite. No nível 15, terá dano - para PVM - de Bow de Vanquish. Para PVP, o dano dele permanece equivalente ao Bow de Verite; 
+Axe of The Slayer (Lvl 1 - 15)= Terá como dano base de armas Exceptional. No nível 15, terá dano - para PVM - de Axe de Vanquish. Para PVP, o dano dele permanece equivalente ao de Exceptional. 
+* Os itens só terão seus respectivos bônus em PVM; 
+* Sistema de level nas armas: a arma será adquirida como Lvl 1 e subira de Lvl ao matar monstros - o bônus subirá proporcionalmente ao seu level; 
+* Os itens precisarão ser reparadas periodicamente - custará gemas + ingot - não será caro para manter; 
+* Os itens serão newbie.
+
+![shield](https://user-images.githubusercontent.com/34516062/35225833-79158786-ff70-11e7-9d98-2ed50f97f58f.png)
+![bow](https://user-images.githubusercontent.com/34516062/35225907-b9195e8e-ff70-11e7-82f5-dc6bf26063a8.png)
+![axe](https://user-images.githubusercontent.com/34516062/35225891-a756d88e-ff70-11e7-9f5f-d9d2fe2d0135.png)
