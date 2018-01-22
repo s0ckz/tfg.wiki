@@ -7,7 +7,7 @@
 
 ### Macro para subir a Skill até 70.1 no UO Steam
 
-* Coloque na mochila uma arma cortante, comida, poções de lesser poison e cloth box with antidote.
+* Coloque na mochila uma arma cortante, poções de lesser poison e cloth box with antidote.
 
 ```
 if not @findobject 'poisoningarma'
