@@ -33,3 +33,17 @@ else
   stop
 endif
 ```
+### Tabela Poisoning
+
+| Arma | Lesser Poison | Poison | Great Poison | Deadly Poison |
+| ------------- |:-------------:|:-------------:|:-------------:|:-------------:|
+| Arma Comum | - | 50.0 | 60.0 | 70.0 |
+| Arma Superior | - | 50.0 | 60.0 | 70.0 |
+| Arma Excepcional | - | 50.0 | 60.0 | 70.0 |
+| Arma Silver | - | 50.0 | 60.0 | 70.0 |
+| Arma Blood | - | 50.0 | 60.0 | 70.0 |
+| Arma Ruin | 75.0 | 75.0 | 75.0 | 75.0 |
+| Arma Might | 80.0 | 80.0 | 80.0 | 80.0 |
+| Arma Force | 85.0 | 85.0 | 85.0 | 85.0 |
+| Arma Power | 90.0 | 90.0 | 90.0 | 90.0 |
+| Arma Vanquish | 95.0 | 95.0 | 95.0 | 95.0 |
