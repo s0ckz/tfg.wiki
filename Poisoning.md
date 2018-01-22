@@ -35,7 +35,7 @@ endif
 ```
 ### Tabela Poisoning
 
-| Arma | Lesser Poison | Poison | Great Poison | Deadly Poison |
+| Arma | Lesser Poison | Poison | Greater Poison | Deadly Poison |
 | ------------- |:-------------:|:-------------:|:-------------:|:-------------:|
 | Arma Comum | - | 50.0 | 60.0 | 70.0 |
 | Arma Superior | - | 50.0 | 60.0 | 70.0 |
