@@ -6,6 +6,12 @@
 * Coloque os ingredientes necessários na mochila, potes vazios e utilize o Mortar para fazer as poções;
 * Alchemy é uma [[Worker Skill]], ou seja, sobe até 70.1 com macro, até 95.1 com [[Power Scrolls]] e até 100.1 com [[Recipe Scrolls]].
 
+* Para fazer Kegs de 100 e de 1000 poções é preciso utilizar o Advanced Alchemy Kit;
+* 1 clique no kit abre o menu para adicionar os reagentes, 2 clique abre o menu de fabricação das kegs;
+* Não se esqueça de colocar um empty keg na bag.
+
+![alchemy](https://user-images.githubusercontent.com/34516062/35585946-83eb90a8-05e0-11e8-93d7-2df1e0aa88f7.jpg)
+
 ### Macro para subir a Skill até 70.1 no UO Steam
 
 ```
