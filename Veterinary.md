@@ -8,11 +8,11 @@
 
 ```
 if not findalias 'animal1'
-  headmsg 'Select first pet'
+  headmsg 'Selecione o primeiro animal'
   promptalias 'animal1'
 endif
 if not findalias 'animal2'
-  headmsg 'Select second pet'
+  headmsg 'Selecione o segundo animal'
   promptalias 'animal2'
 endif
 if skill 'veterinary' < 100.1
