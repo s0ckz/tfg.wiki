@@ -15,10 +15,6 @@ if not findalias 'animal2'
   headmsg 'Select second pet'
   promptalias 'animal2'
 endif
-if not findalias 'bandages'
-  headmsg 'Select bandages'
-  promptalias 'bandages'
-endif
 if skill 'veterinary' < 100.1
   if counttype '0xe21' '0' 'backpack' > 0
     if hits 'animal1' < 20
@@ -46,10 +42,8 @@ if skill 'veterinary' < 100.1
       waitfortarget 15000
       target! 'animal2'
     endif
-    //Curar o animal mais ferido
-    if @findobject 'bandages'
-      useobject 'found'
-    endif
+    //Heal the lowest HP pet
+    usetype! '0xe21'
     if hits 'animal1' > hits 'animal2'
       autotargetobject 'animal2'
       pause 3500
