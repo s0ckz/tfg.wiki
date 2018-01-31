@@ -46,7 +46,7 @@ if skill 'veterinary' < 100.1
       waitfortarget 15000
       target! 'animal2'
     endif
-    //Heal the lowest HP pet
+    //Curar o animal mais ferido
     if @findobject 'bandages'
       useobject 'found'
     endif
