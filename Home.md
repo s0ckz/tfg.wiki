@@ -17,6 +17,7 @@ Aqui você encontrará informações cruciais para curtir o shard da melhor form
 * [[Pontos de Interesses (POIs)]]
 * [[PVP]]
 * [[Casas]]
+* [[Sistema de Vendors]]
 * [[Coleta de Recursos]]
 * [[Eventos Disponíveis]]
 * [[Quests]]
