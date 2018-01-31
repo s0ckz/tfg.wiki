@@ -3,11 +3,15 @@
 * Cada quiosque tem o limite máximo de 4 NPC's Vendors;
 * Uma vez colocado, o NPC cobra cerca de 1200gps por dia, caso não tenha dinheiro no vendor ele irá se demitir e então irá vagar um lugar no quiosque.
 
-Localização dos Quiosques:
+##Localização dos Quiosques:
 
-|----------------|-----------------------|
 | Local | Coordenadas |
+| ------------- |:-------------:|
 | Minoc | 2710, 520 |
 | Cove Terrutory | 2580, 1090 |
 | Moonglow Territory | 4649, 1380 |
 | Britain Territory | 1668, 1480 |
+
+##Exemplo de quiosque
+
+![01-31-2018 21 44 45](https://user-images.githubusercontent.com/34516062/35653916-808f9fac-06d1-11e8-8805-7b0533c648a1.jpg)
