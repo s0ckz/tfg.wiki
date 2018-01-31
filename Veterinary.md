@@ -57,6 +57,7 @@ if skill 'veterinary' < 100.1
   endif
 else
   headmsg 'Skill Completa!'
+  msg 'all stop'
   stop
 endif
 
