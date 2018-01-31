@@ -17,7 +17,7 @@ if not findalias 'animal2'
 endif
 if skill 'veterinary' < 100.1
   if counttype '0xe21' '0' 'backpack' > 0
-    if hits 'animal1' < 20
+    if hits 'animal1' <= 20
       msg 'all stop'
       usetype! '0xe21'
       waitfortarget 15000
@@ -27,7 +27,7 @@ if skill 'veterinary' < 100.1
       while not hits 'animal1' == maxhits 'animal1'
       endwhile
     endif
-    if hits 'animal2' < 20
+    if hits 'animal2' <= 20
       msg 'all stop'
       usetype! '0xe21'
       waitfortarget 15000
@@ -38,11 +38,11 @@ if skill 'veterinary' < 100.1
       endwhile
     endif
     if hits 'animal1' == hits 'animal2'
+      canceltarget
       msg 'all kill'
       waitfortarget 15000
       target! 'animal2'
     endif
-    //Heal the lowest HP pet
     usetype! '0xe21'
     if hits 'animal1' > hits 'animal2'
       autotargetobject 'animal2'
@@ -57,7 +57,6 @@ if skill 'veterinary' < 100.1
   endif
 else
   headmsg 'Skill Completa!'
-  msg 'all stop'
   stop
 endif
 
