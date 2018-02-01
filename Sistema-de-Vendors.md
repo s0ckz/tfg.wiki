@@ -1,7 +1,8 @@
 * O sistema de vendor NPC's é composto de quatro quiosques com quatros NPC's vendors em cada quiosque.
 * A deed de NPC Vendor pode ser adquirida no NPC Provisioner;
 * Cada quiosque tem o limite máximo de 4 NPC's Vendors;
-* Uma vez colocado, o NPC cobra cerca de 1200gps por dia, caso não tenha dinheiro no vendor ele irá se demitir e então irá vagar um lugar no quiosque.
+* Uma vez colocado, o NPC cobra cerca de 1200gps por dia, caso não tenha dinheiro no vendor ele irá se demitir e então irá vagar um lugar no quiosque;
+* Para colocar dinheiro no NPC Vendor basta arrastar os gps pra cima dele, sem Hiding ou Stealth.
 
 ### Localização dos Quiosques:
 
