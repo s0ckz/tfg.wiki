@@ -4,14 +4,15 @@
 * É preciso utilizar Sewing Kit;
 * Confira no site a [Tabela Tailoring](http://www.tfg.com.br/dw/tabela-skills-craft.html);
 * Tailoring é uma [[Worker Skill]], ou seja, sobe até 70.1 com macro, até 95.1 com [[Power Scrolls]] e até 100.1 com [[Recipe Scrolls]].
+* Para fazer panos em grande quantidade, compre sementes de algodão no NPC Farmer, vá em um lugar fora da proteção ou em casa, jogue as sementes no chão e clique 2x nelas.
 
 ### Macro para subir a Skill até 70.1 no UO Steam
 
 #### Macro para fazer pano a partir de algodão:
 
-* Esteja perto de um Wheel, um Loom e um container no são para colocar os rolos;
+* Esteja perto de um Wheel, um Loom e um container no chão para colocar os rolos;
 * Comece com o algodão na mochila;
-* Quando os rolos estiverem prontos basta utilizar o Sewing Kit para transformá-lo em pano.
+* Quando os rolos estiverem prontos, basta utilizar o Sewing Kit para transformá-los em pano.
 
 ```
 if not @findobject 'containertailor'
