@@ -8,6 +8,8 @@
 
 #### [Macro de Lumber em Minoc para Easy UO](https://github.com/s0ckz/tfg/files/1563176/Easyuo_lumber_Macro_Minoc_1_2.txt)
 
+#### [Easyuo_Lumber_Macro_Yew.txt](https://github.com/s0ckz/tfg/files/1698881/Easyuo_Lumber_Macro_Yew.txt)
+
 #### Logs disponíveis por ordem de raridade:
 ```
 1 - Log
