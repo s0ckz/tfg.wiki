@@ -18,8 +18,8 @@
 ### O que é buffer?
 
 Buffer é um sistema limitador para Lumberjacking, Mining e Fishing. Todos os dias o limite é renovado às 21h.
-Para Lumber e Fishing, não é possível coletar recursos com buffer zerado, mas a skill sobe até 70.1.
-Para Mining, continua coletando minérios com buffer zerado, mas em menor quantidade. A skill mining também sobe com buffer zerado. Para consultar o buffer digite _**.buffer**_
+Para Lumber e Fishing, não é possível coletar recursos com buffer vazio, mas a skill sobe até 70.1.
+Para Mining, continua coletando minérios com buffer vazio, mas em menor quantidade. As 3 skills também sobem com buffer vazio. Para consultar o buffer digite _**.buffer**_
 
 ### Por que minha Skill XXX não passa de 70%?
 
