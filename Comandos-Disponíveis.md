@@ -77,4 +77,5 @@
 | turn left | gira o barco para esquerda |
 | turn right | gira o barco para direita |
 | stop | para a navegação |
+| drop anchor / raise anchor | ancora o barco |
 | spell recall na chave | te leva ao barco |
