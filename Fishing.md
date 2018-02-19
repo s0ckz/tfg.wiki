@@ -42,27 +42,35 @@ if not @findobject 'containerdobarco'
   headmsg 'Selecione o container do barco'
   promptalias 'containerdobarco'
 endif
-if skill 'fishing' < 70
+if skill 'fishing' < 70.1
   while not @injournal 'There are no fish'
-    for 2
-      useobject 'vara'
-      waitfortarget 15000
-      targettileoffset! -4 -4 -3
-      pause 3500
-      useobject 'vara'
-      waitfortarget 15000
-      targettileoffset! -4 4 -3
-      pause 3500
-      useobject 'vara'
-      waitfortarget 15000
-      targettileoffset! 4 -4 -3
-      pause 3500
-      useobject 'vara'
-      waitfortarget 15000
-      targettileoffset! 4 4 -3
-      pause 3500
-      endif
-    endfor
+@clearjournal
+  while not @injournal 'There are no fish'
+    useobject 'vara'
+    waitfortarget 15000
+    targettileoffset! -4 -4 -3
+    pause 3500
+  endwhile
+  @clearjournal
+  while not @injournal 'There are no fish'
+    useobject 'vara'
+    waitfortarget 15000
+    targettileoffset! -4 4 -3
+    pause 3500
+  endwhile
+  @clearjournal
+  while not @injournal 'There are no fish'
+    useobject 'vara'
+    waitfortarget 15000
+    targettileoffset! 4 -4 -3
+    pause 3500
+  endwhile
+  @clearjournal
+  while not @injournal 'There are no fish'
+    useobject 'vara'
+    waitfortarget 15000
+    targettileoffset! 4 4 -3
+    pause 3500
   endwhile
   while @findtype '0x9cd' '0' 'backpack'
     useobject 'faca'
