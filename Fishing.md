@@ -43,8 +43,7 @@ if not @findobject 'containerdobarco'
   promptalias 'containerdobarco'
 endif
 if skill 'fishing' < 70.1
-  while not @injournal 'There are no fish'
-@clearjournal
+  @clearjournal
   while not @injournal 'There are no fish'
     useobject 'vara'
     waitfortarget 15000
