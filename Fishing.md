@@ -6,6 +6,7 @@
 * Quanto mais skill, maior a chance de pegar peixes mágicos;
 * Fishing é uma [[Worker Skill]], ou seja, sobe até 70.1 com macro, até 95.1 com [[Power Scrolls]] e até 100.1 com [[Recipe Scrolls]];
 * Existe buffer diário para fishing. Para consultar o buffer digite **_.buffer_** ingame;
+* O buffer é um limitador diário, renovado todos os dias às 21h;
 * A skill sobe com ou sem buffer;
 * Não coleta peixes com buffer vazio.
 
