@@ -4,8 +4,10 @@
 * É preciso utilizar um Fishing Pole;
 * Não é possível pescar em cima de uma montaria;
 * Quanto mais skill, maior a chance de pegar peixes mágicos;
-* Fishing é uma [[Worker Skill]], ou seja, sobe até 70.1 com macro, até 95.1 com [[Power Scrolls]] e até 100.1 com [[Recipe Scrolls]].
-* Existe buffer diário para fishing. Para consultar o buffer digite **_.buffer_** ingame.
+* Fishing é uma [[Worker Skill]], ou seja, sobe até 70.1 com macro, até 95.1 com [[Power Scrolls]] e até 100.1 com [[Recipe Scrolls]];
+* Existe buffer diário para fishing. Para consultar o buffer digite **_.buffer_** ingame;
+* A skill sobe com ou sem buffer;
+* Não coleta peixes com buffer vazio.
 
 #### Peixes disponíveis por ordem de raridade.
 
@@ -117,4 +119,4 @@ else
 endif
 ```
 
-* O macro funciona pescando em quatro pontos distintos por 2x, pega a faca e corta os 4 tipos de peixes mais comuns, anda um pouco com o barco para frente, guarda todos os peixes cortados no container do barco e continua pescando.
+* O macro funciona pescando em quatro pontos distintos, pega a faca e corta os 4 tipos de peixes mais comuns, anda um pouco com o barco para frente, guarda todos os peixes cortados no container do barco e continua pescando.
