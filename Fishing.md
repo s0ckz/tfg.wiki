@@ -99,7 +99,6 @@ if skill 'fishing' < 70.1
   pause 1000
   msg 'stop'
   pause 3000
-  @clearjournal
   while @findtype '0x97a' '0' 'backpack'
     moveitem! 'found' 'containerdobarco'
     pause 400
