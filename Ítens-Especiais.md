@@ -30,6 +30,7 @@
 | Tipo | Benefício Power Blow |
 | ------------- |:-------------:|
 | Armas Silver | Skeleton, Zombie, Liche, Spectre |
+| Armas Blood | Prisma, Drake, Dragon, Wyrm, Balron |
 | Armas Ruin |  |
 | Armas Might |  |
 | Armas Force |  |
