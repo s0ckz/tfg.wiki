@@ -19,7 +19,7 @@
 #### Itens 15 Gemas (Monstro do Mês)
 
 | Item | Benefício PVP | Benefício PVM Lvl 15 |
-| ----------------------------------- |:-------------:|:-------------:|
+| ------------------------------------------ |:------------------------------:|:---------------------------------:|
 | Shield of The Defender (Lvl 1 - 15) | Armor de Escudo de Verite | Armor entre Chaos/Order e Adamantium  |
 | Bow of The Destroyer (Lvl 1 - 15) | Dano de Bow de Verite | Dano de Bow of Vanquish |
 | Axe of The Slayer (Lvl 1 - 15) | +13 all stats, +1 mana/1s | Dano de Axe of Vanquish |
