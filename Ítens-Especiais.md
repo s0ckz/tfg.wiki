@@ -2,7 +2,7 @@
 
 | Tipo | Benefício Power Blow |
 | ------------- |:-------------:|
-| Armas Silver | Monstros de Cemitério |
+| Armas Silver | Skeleton, Zombie, Liche, Spectre |
 | Armas Ruin |  |
 | Armas Might |  |
 | Armas Force |  |
