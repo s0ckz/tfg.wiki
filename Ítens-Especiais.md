@@ -1,4 +1,22 @@
-### Tabela de Armas Não Craftáveis
+#### Worker Robe
+
+| Nível | Benefício | Panos True |
+| ------------- |:-------------:|:-------------:|
+| Level 0 | +10 all stats, +1 mana/3s | 50 black + 50 gray + 50 white  |
+| Level 1 | +13 all stats, +1 mana/3s | 20 black + 20 gray + 20 white |
+| Level 2 | +13 all stats, +1 mana/1s | 30 black + 30 gray + 30 white |
+| Level 3 | +50% loot itens e +25% dano PVM | 50 black + 50 gray + 50 white |
+
+#### Warrior Robe
+
+| Nível | Benefício | Panos True |
+| ------------- |:-------------:|:-------------:|
+| Level 0 | +10 all stats, +15 armor | 50 black + 50 gray + 50 white  |
+| Level 1 | +13 all stats, +15 armor | 20 black + 20 gray + 20 white |
+| Level 2 | +13 all stats, +25 armor | 30 black + 30 gray + 30 white |
+| Level 3 | +25% loot itens e +50% dano PVM | 50 black + 50 gray + 50 white |
+
+#### Tabela de Armas Não Craftáveis
 
 | Tipo | Benefício Power Blow |
 | ------------- |:-------------:|
