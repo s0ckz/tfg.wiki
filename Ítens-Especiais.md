@@ -16,6 +16,15 @@
 | Level 2 | +13 all stats, +25 armor | 30 black + 30 gray + 30 white |
 | Level 3 | +25% loot itens e +50% dano PVM | 50 black + 50 gray + 50 white |
 
+#### Itens 15 Gemas (Monstro do Mês)
+
+| Item | Benefício PVP | Benefício PVM Lvl 15 |
+| ------------- |:-------------:|:-------------:|
+| Shield of The Defender (Lvl 1 - 15) | Armor de Escudo de Verite | Armor entre Chaos/Order e Adamantium  |
+| Bow of The Destroyer (Lvl 1 - 15) | Dano de Bow de Verite | Dano de Bow of Vanquish |
+| Axe of The Slayer (Lvl 1 - 15) | +13 all stats, +1 mana/1s | Dano de Axe of Vanquish |
+
+
 #### Tabela de Armas Não Craftáveis
 
 | Tipo | Benefício Power Blow |
