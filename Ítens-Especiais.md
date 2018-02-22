@@ -35,3 +35,12 @@
 | Armas Force |  |
 | Armas Power |  |
 | Armas Vanquish |  |
+
+#### Tabela de Armas Excepcionais Especiais
+
+| Tipo | Magia PVM |
+| ------------- |:-------------:|
+| Armas Frost | Paralyze |
+| Armas Lightning | Lightning |
+| Armas Fire | Flamestrike |
+* Frost: paralisa o monstro e desabilita seu Spell Dispel por 120s
