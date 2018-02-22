@@ -44,3 +44,11 @@
 | Armas Lightning | Lightning |
 | Armas Fire | Flamestrike |
 * Frost: paralisa o monstro e desabilita seu Spell Dispel por 120s
+
+#### Tabela de Itens Diversos
+
+| Tipo | Benefício |
+| ------------- |:-------------:|
+| Deed Ethereal Mount | Montaria Newbie Transparente |
+| Paragon Talisman | Aplica cor de Paragon na Montaria Ethereal |
+| Exceptional Runebook | Runebook com mais funções |
