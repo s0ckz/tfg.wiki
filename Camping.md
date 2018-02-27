@@ -45,7 +45,7 @@ if skill 'camping' < 100.1
   else
     headmsg 'Acabou o kindling!'
     pause 3000
-    logoutbutton
+    stop
   endif
 else
   headmsg 'Skill Completa!'
