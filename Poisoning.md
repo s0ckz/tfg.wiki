@@ -14,22 +14,33 @@ if not @findobject 'poisoningarma'
   headmsg 'Selecione uma Arma'
   promptalias 'poisoningarma'
 endif
-if skill 'poisoning' < 70.1
-  @clearjournal
-  useskill 'Poisoning'
-  waitfortarget 15000
-  target! 'poisoningarma'
-  waitfortarget 15000
-  targettype! '0xf0e' '73' //lesser poison
-  pause 3000
-  if @injournal 'Voce aplicou' 'system'
-    usetype! 0x1422 'any' 0x4011be18 //cloth box with antidote
+if not @findobject 'suabackpack'
+  headmsg 'Selecione sua mochila'
+  promptalias 'suabackpack'
+endif
+if counttype '0xf0e' '73' 'backpack' > 0
+  if skill 'poisoning' < 70.1
+    @clearjournal
+    useskill 'Poisoning'
     waitfortarget 15000
     target! 'poisoningarma'
-    pause 2000
+    waitfortarget 15000
+    targettype! '0xf0e' '73' //lesser poison
+    pause 3000
+    if @injournal 'Voce aplicou' 'system'
+      usetype! 0x1422 'any' 'suabackpack' //<-----
+      waitfortarget 15000
+      target! 'poisoningarma'
+      pause 2000
+    endif
+  else
+    headmsg 'Utilize Power Scrolls!'
+    pause 3000
+    stop
   endif
 else
-  headmsg 'Utilize Power Scrolls!'
+  headmsg 'Acabaram as pocoes!'
+  pause 3000
   stop
 endif
 ```
