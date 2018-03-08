@@ -5,22 +5,28 @@
 ### Macros básicos para PvP no UO Steam
 
 ```
-//magic arrow no ultimo alvo
+//auto attack
+@getenemy 'enemy' 'murderer' 'criminal' 'nearest'
+if @inrange 'enemy' 15
+  attack 'enemy'
+endif
+```
+```
+//magic arrow no inimigo
+autotargetenemy!
 cast "Magic Arrow"
-waitfortarget 1500
-target! 'last'
 ```
 ```
 //paralyze no ultimo alvo
+autotargetenemy!
 cast "Paralyze"
-waitfortarget 1500
-target! 'last'
 ```
 ```
 //equipar arma e atacar o ultimo alvo
 clearhands 'both'
 if not findalias 'arma'
-  setalias 'arma'
+  headmsg 'Selecione uma arma'
+  promptalias 'arma'
 else
   equipitem! 'arma' 2
   pause 400
@@ -39,7 +45,10 @@ usetype '0xf82' '38'
 ```
 ```
 //explodir lasser explosion na bag
-cast "Magic Arrow" 
-waitfortarget 1500 
-targettype! '0xf02' '0'
+  if @autotargettype 0xf02
+    cast 'Magic Arrow'
+  else
+    autotargetself
+    cast 'Dispel'
+  endif
 ```
