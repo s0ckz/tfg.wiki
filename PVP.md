@@ -17,7 +17,7 @@ autotargetenemy!
 cast "Magic Arrow"
 ```
 ```
-//paralyze no ultimo alvo
+//paralyze no inimigo
 autotargetenemy!
 cast "Paralyze"
 ```
@@ -45,10 +45,10 @@ usetype '0xf82' '38'
 ```
 ```
 //explodir lasser explosion na bag
-  if @autotargettype 0xf02
-    cast 'Magic Arrow'
-  else
-    autotargetself
-    cast 'Dispel'
-  endif
+if @autotargettype 0xf02
+  cast 'Magic Arrow'
+else
+  autotargetself
+  cast 'Dispel'
+endif
 ```
