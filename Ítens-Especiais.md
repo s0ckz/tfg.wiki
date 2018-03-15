@@ -46,6 +46,18 @@
 | Armas Fire | Flamestrike |
 * Frost: paralisa o monstro e desabilita seu Spell Dispel por 120s
 
+#### Scrolls
+
+| Tipo | Benefício | Duração |
+| ------------- |:-------------:|:-------------:|
+| [[Power Scrolls]] | Aumenta skill | Permanente  |
+| [[Recipe Scrolls]] | Quest para GMzar skill | Até chegar a 100 |
+| Dwarf Scroll | +3,0 Skill Mining | 3 minutos |
+| Navigation Scroll | +3,0 Skill Cartography | 3 minutos |
+| Scroll of the Seamtress | +2,0 Skill Tailoring | 3 minutos |
+| Scroll of The Tailor | +3,0 Skill Tailoring | 3 minutos |
+| Buffer Scrolls | Aumenta Buffer | Diário |
+
 #### Tabela de Itens Diversos
 
 | Tipo | Benefício |
