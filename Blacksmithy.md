@@ -13,7 +13,7 @@ if skill 'blacksmithy' < 70.1
   for 20
     usetype! '0x1bef'
     @automenu '' 'shaped'
-    pause '2800'
+    pause '1800'
   endfor
   else
   headmsg 'Utilize Power Scrolls!'
