@@ -5,7 +5,7 @@
 * Mining é uma [[Worker Skill]], ou seja, sobe até 70.1 com macro, até 95.1 com [[Power Scrolls]] e até 100.1 com [[Recipe Scrolls]];
 * Quanto mais skill, maior a chance de pegar bons ores.
 * GM Mining não erra smelting, e possui maior economia de buffer;
-* Tanto os ores quanto as pedras mais raros podem ser mais facilmente encontrados em algumas minas do que outras;
+* Tanto os ores quanto as pedras mais raros podem ser mais facilmente encontrados em algumas minas do que em outras;
 * Existe buffer diário para mining. Para consultar o buffer digite **_.buffer_** ingame;
 * O buffer é um limitador diário, renovado todos os dias às 21h;
 * Após esgotar o buffer, continua pegando ore, porém, em menor quantidade.
