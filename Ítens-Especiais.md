@@ -11,9 +11,9 @@
 
 | Nível | Benefício | Panos True |
 | ------------- |:-------------:|:-------------:|
-| Level 0 | +10 all stats, +15 armor | 50 black + 50 gray + 50 white  |
-| Level 1 | +13 all stats, +15 armor | 20 black + 20 gray + 20 white |
-| Level 2 | +13 all stats, +25 armor | 30 black + 30 gray + 30 white |
+| Level 0 | +7 all stats, +15 armor | 50 black + 50 gray + 50 white  |
+| Level 1 | +10 all stats, +15 armor | 20 black + 20 gray + 20 white |
+| Level 2 | +10 all stats, +25 armor | 30 black + 30 gray + 30 white |
 | Level 3 | +25% loot itens e +50% dano PVM | 50 black + 50 gray + 50 white |
 
 #### Itens 15 Gemas (Monstro do Mês)
