@@ -23,4 +23,4 @@ Aqui você encontrará informações cruciais para curtir o shard da melhor form
 * [[Quests]]
 * [[Sistema de Caça a Tesouros]]
 * [[Área VIP TFG]]
-* [[Ítens Especiais]]
+* [[Itens Especiais]]
