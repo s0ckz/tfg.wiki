@@ -18,7 +18,6 @@ Aqui você encontrará informações cruciais para curtir o shard da melhor form
 * [[PVP]]
 * [[Casas]]
 * [[Sistema de Vendors]]
-* [[Coleta de Recursos]]
 * [[Eventos Disponíveis]]
 * [[Quests]]
 * [[Sistema de Caça a Tesouros]]
