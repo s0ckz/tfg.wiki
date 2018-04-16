@@ -5,6 +5,7 @@
 * Confira no site a [Tabela Tailoring](http://www.tfg.com.br/dw/tabela-skills-craft.html);
 * Tailoring é uma [[Worker Skill]], ou seja, sobe até 70.1 com macro, até 95.1 com [[Power Scrolls]] e até 100.1 com [[Recipe Scrolls]].
 * Para fazer panos em grande quantidade, compre sementes de algodão no NPC Farmer, vá em um lugar fora da proteção ou em casa, jogue as sementes no chão e clique 2x nelas.
+* 1 semente = 30 cottons = 180 spools = 45 bolts = 2.250 panos
 
 ### Macro para subir a Skill até 70.1 no UO Steam
 
