@@ -53,6 +53,7 @@
 | .inv | tomar poção invisibility |
 | .fs | utilizar scroll flame strike |
 | .cl | utilizar scroll chain lightning |
+| .war_status | verifica warmode status |
 
 
 ### Comandos utilizados dentro de casas
