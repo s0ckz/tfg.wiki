@@ -1,6 +1,7 @@
 ### Funções
 
 * Habilidade usada para logout mais ágil.
+* O tempo de logout varia entre 60s até 30s para GM na skill.
 
 
 ### Macro para UO Steam
