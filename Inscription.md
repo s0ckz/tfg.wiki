@@ -4,6 +4,7 @@
 * É preciso utilizar blank scroll e os reagentes específicos para cada magia;
 * Confira no site a [Tabela Inscription](http://www.tfg.com.br/dw/tabela-skills-craft.html);
 * Inscription é uma [[Worker Skill]], ou seja, sobe até 70.1 com macro, até 95.1 com [[Power Scrolls]] e até 100.1 com [[Recipe Scrolls]].
+* GM Inscription consome 20% a menos de mana para fazer scrolls e pode fazer full spellbook pelo menu da skill.
 
 ### Macro para subir a Skill até 70.1 no UO Steam
 
