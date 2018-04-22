@@ -9,6 +9,7 @@
 * O buffer é um limitador diário, renovado todos os dias às 21h;
 * A skill sobe com ou sem buffer;
 * Não coleta peixes com buffer vazio.
+* É possível vender fish e fish steaks para o npc.
 
 #### Peixes disponíveis por ordem de raridade.
 
