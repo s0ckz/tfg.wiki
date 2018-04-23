@@ -12,3 +12,16 @@ Como mostra as figuras abaixo, basta seguir o fluxo das telas.
 
 
 ![11](https://user-images.githubusercontent.com/34516062/34048475-f854082c-e19a-11e7-89c8-80d8c0f2fe2a.jpg)
+
+
+### Dicas para iniciantes:
+
+* Escolha duas [[Worker Skill]] com 50 pontos cada uma. Dê preferência para skills mais demoradas como Tailoring e Poisoning ou skills que gastam muitos recursos sem retorno como Cartography.
+* Depois de criado o personagem, você poderá distribuir 2500 pontos em skills diversas (não worker). Dê preferência para Magery, Healing, Meditation.
+* Antes de comaçar a macroar, vale a pena rodar os npc da cidade digitando "Vendor Train", para subir skills até 20.0;
+* Skills de combats são fáceis de subir, possuem rate easy + 0,1% por acerto;
+* Para completar 100 de status (str, int e dex) basta evoluir as [[Skills]] a seguir:
+1 - STR => [[Wrestling]] (Combats sem arma)
+2 - INT => Meditation ([[Inscription]])
+3 - DEX => [[Hiding]]
+
