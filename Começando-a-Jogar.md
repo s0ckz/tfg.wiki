@@ -21,6 +21,7 @@ Como mostra as figuras abaixo, basta seguir o fluxo das telas.
 * Antes de comaçar a macroar, vale a pena rodar os npc da cidade digitando "Vendor Train", para subir skills até 20.0;
 * Skills de combats são fáceis de subir, possuem rate easy + 0,1% por acerto;
 * Para completar 100 de status (str, int e dex) basta evoluir as [[Skills]] a seguir:
+
 | Status | Skill para subir |
 | ------------- |:-------------:|
 | STR | [[Wrestling]] |
