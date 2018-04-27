@@ -36,15 +36,17 @@ if mana <= 10
     replay
   endif
   while not mana == maxmana
+    pause 200
   endwhile
 endif
-if skill 'inscription' < 70.1
+if skill 'inscription' < 200.1
+  clearautomenu
   useobject! 'blankscrolls'
-  @automenu '' 'Magic Arrow'
+  @automenu 'Spell Circles' 'First Circle' 'Spell Circle 1' 'Magic Arrow'
   pause '3000'
   while @findtype '0x1f32' '0' 'backpack'
-  moveitem! 'found' 'scrollcontainer'
-  pause 400
+    moveitem! 'found' 'scrollcontainer'
+    pause 600
   endwhile
 else
   headmsg 'Utilize Power Scrolls!'
