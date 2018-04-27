@@ -39,7 +39,7 @@ if mana <= 10
     pause 200
   endwhile
 endif
-if skill 'inscription' < 200.1
+if skill 'inscription' < 70.1
   clearautomenu
   useobject! 'blankscrolls'
   @automenu 'Spell Circles' 'First Circle' 'Spell Circle 1' 'Magic Arrow'
