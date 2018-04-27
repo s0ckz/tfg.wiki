@@ -10,7 +10,7 @@
 
 #### Instruções do macro:
 
-* Rode o macro em um local seguro com um baú no chão;
+* Rode o macro em um local seguro com um baú no chão ou no banco;
 * Tenha na mochila: blank scrolls e reagentes;
 * Este macro especificamente faz scrolls de Magic Arrow que consome apenas Sulfurous Ash;
 * Posição ideal como na imagem:
