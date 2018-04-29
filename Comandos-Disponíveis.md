@@ -34,6 +34,7 @@
 | .pm | mensagem privada para outro player |
 | .reply | responder um pm |
 | .private | não mandar e não responder mensagens |
+| .toggle_special_robe_gump | gump de mudança de robe |
 
 ### Comandos de ação e PvP ou PvM
 
