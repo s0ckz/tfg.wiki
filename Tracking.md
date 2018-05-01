@@ -9,7 +9,7 @@
 if skill 'tracking' < 100.1
     warmode 'off'
     useskill 'tracking'
-    @automenu '' '' '' ''
+    @automenu! '' '' '' ''
     pause 3500
     warmode 'on'
 else
