@@ -16,12 +16,10 @@
 
 ```
 if skill 'alchemy' < 70.1
-  for 20
-    usetype! '0xf87' //nightshade
-    @automenu '' 'Lesser Poison'
-    pause '2800'
-  endfor
-  else
+  usetype! '0xf88' '0' //nightshade
+  @automenu! 'Alchemy Menu' 'Lesser Poison'
+  pause '2800'
+else
   headmsg 'Utilize Power Scrolls!'
   stop
 endif
