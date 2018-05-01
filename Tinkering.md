@@ -9,7 +9,7 @@
 
 #### Instruções do macro:
 
-* Rode o macro em um local seguro com um baú no chão;
+* Rode o macro em um local seguro com um baú no chão ou no banco;
 * Tenha na mochila: iron ingots e tinker tools;
 * Posição ideal como na imagem:
 
@@ -22,7 +22,7 @@ if not @findobject 'containertink'
 endif
 if skill 'tinkering' < 30.6
     usetype! '0x1ebc'
-    @automenu '' 'Parts' 'Parts' 'gears'
+    @automenu! '' 'Parts' 'Parts' 'gears'
     pause '3000'
     while @findtype '0x1053' '0' 'backpack'
       moveitem! 'found' 'containertink'
@@ -31,7 +31,7 @@ if skill 'tinkering' < 30.6
 else
   if skill 'tinkering' < 70.1
       usetype! '0x1ebc'
-      @automenu '' 'Parts' 'Parts' 'clock parts'
+      @automenu! '' 'Parts' 'Parts' 'clock parts'
       pause '3000'
       while @findtype '0x104f' '0' 'backpack'
         moveitem! 'found' 'containertink'
