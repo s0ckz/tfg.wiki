@@ -9,11 +9,9 @@
 
 ```
 if skill 'carpentry' < 70.1
-  for 20
   usetype! '0x1034'  //saw
-  @automenu '' 'board'
+  @automenu! 'Carpentry' 'board'
   pause '2800'
-  endfor
 else
   headmsg 'Utilize Power Scrolls!'
   stop
@@ -23,11 +21,9 @@ ou
 
 ```
 if skill 'carpentry' < 70.1
-  for 20
   usetype! '0x1034'  //saw
-  @automenu '' 'blank scroll' 'Blank scrolls' 'blank scroll'
+  @automenu! 'Carpentry' 'blank scroll' 'Blank scrolls' 'blank scroll'
   pause '3000'
-  endfor
 else
   headmsg 'Utilize Power Scrolls!'
   stop
