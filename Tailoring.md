@@ -56,7 +56,7 @@ if skill 'tailoring' < 70.1
     usetype '0xf9d'  //Sewing Kit
     waitfortarget 15000
     targettype! '0x175d'
-    @automenu '' 'Cloth Box'
+    @automenu! '' 'Cloth Box'
     pause 6000
   while @findtype '0x1422' '65' 'backpack'
     moveitem! 'found' 'containertailor'
