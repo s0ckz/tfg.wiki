@@ -42,7 +42,7 @@ endif
 if skill 'inscription' < 70.1
   clearautomenu
   useobject! 'blankscrolls'
-  @automenu 'Spell Circles' 'First Circle' 'Spell Circle 1' 'Magic Arrow'
+  @automenu! 'Spell Circles' 'First Circle' 'Spell Circle 1' 'Magic Arrow'
   pause '3000'
   while @findtype '0x1f32' '0' 'backpack'
     moveitem! 'found' 'scrollcontainer'
