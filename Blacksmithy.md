@@ -10,12 +10,10 @@
 
 ```
 if skill 'blacksmithy' < 70.1
-  for 20
-    usetype! '0x1bef'
-    @automenu '' 'shaped'
-    pause '1800'
-  endfor
-  else
+  usetype! '0x1bef' '0'
+  @automenu! 'Blacksmithing' 'Shaped Iron'
+  pause '1800'
+else
   headmsg 'Utilize Power Scrolls!'
   stop
 endif
