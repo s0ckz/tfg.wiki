@@ -10,8 +10,8 @@
 
 ```
 if skill 'bowcraft' < 70.1
-  usetype! '0x1bd1'
-  @automenu '' 'arrow'
+  usetype! '0x1bd1' '0'
+  @automenu! '' 'arrow'
   pause '3000'
 else
   headmsg 'Utilize Power Scrolls!'
