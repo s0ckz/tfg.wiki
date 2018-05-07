@@ -3,6 +3,8 @@
 * Monstro do Mês de Janeiro / 2018: Ettins & Ettin Lords; 
 * Monstro do Mês de Fevereiro / 2018: Liche & Liche Lord;
 * Monstro do Mês de Março / 2018: Skeleton;
+* Monstro do Mês de Abril / 2018: Earth Elemental;
+* Monstro do Mês de Maio / 2018: Orcs;
 * Drops possíveis: Gemas Mágicas, Paragon Ethereal Mount Talisman, Deed Ethereal Mount, Panos True, Mapas do Tesouro Level 4 / 5, Power Scrolls;
 * Gemas Mágicas: Junte as 15 possíveis! Você poderá trocá-la por itens que o ajudarão bastante in-game.
 
