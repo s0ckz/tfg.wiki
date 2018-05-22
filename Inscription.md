@@ -35,8 +35,8 @@ if mana <= 10
   if @injournal 'Voce perdeu sua' 'system'
     replay
   endif
-  while not mana == maxmana
-    pause 200
+  while not mana >= maxmana
+    pause 1000
   endwhile
 endif
 if skill 'inscription' < 70.1
