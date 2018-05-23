@@ -52,3 +52,8 @@ else
   cast 'Dispel'
 endif
 ```
+```
+//recall
+msg '.inv'
+msg '.recall 1,2' //pagina 1 runa 2
+```
