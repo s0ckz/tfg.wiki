@@ -53,7 +53,7 @@ if not @findobject 'containertailor'
   promptalias 'containertailor'
 endif
 if skill 'tailoring' < 70.1
-    usetype '0xf9d'  //Sewing Kit
+    usetype! '0xf9d' '0' 'backpack'  //Sewing Kit
     waitfortarget 15000
     targettype! '0x175d'
     @automenu! '' 'Cloth Box'
