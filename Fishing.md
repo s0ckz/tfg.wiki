@@ -108,11 +108,11 @@ if skill 'fishing' < 70.1
     pause 400
   endwhile
   while @findtype '0x3b03' '0' 'backpack'
-    moveitem! 'found' 'containerbarco'
+    moveitem! 'found' 'containerdobarco'
     pause 1000
   endwhile
   while @findtype '0x3b08' '0' 'backpack'
-    moveitem! 'found' 'containerbarco'
+    moveitem! 'found' 'containerdobarco'
     pause 1000
   endwhile
 else
