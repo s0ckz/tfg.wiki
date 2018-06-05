@@ -8,7 +8,7 @@ Link: [clique aqui](http://www.tfg.com.br/site/orion)
 1. Execute o arquivo OrionLauncher.exe dentro de [pasta do Orion TFG]\Orion Launcher\OrionLauncher.exe
 1. Clique em "Launch"
 
-Caso não dê nenhum erro, o Orion já está pronto para uso.
+* Siga o passo a passo das [[Configurações Iniciais]]
 
 ## Patches
 
