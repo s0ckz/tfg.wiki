@@ -5,6 +5,8 @@
 
 ### Macro para subir a Skill até 100.1 no UO Steam
 
+* Ligue este macro em um char secundário. Quem sobe skill é quem recebe a magia.
+
 ```
 if mana < 40
   @clearjournal
