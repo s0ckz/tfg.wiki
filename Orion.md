@@ -7,7 +7,8 @@ Link: [clique aqui](http://www.tfg.com.br/site/orion)
 1. Descompacte em uma pasta com permissão de leitura e gravação. Exemplo: C:\TFG;
 2. Execute o arquivo OrionLauncher.exe dentro de [pasta do Orion TFG]\Orion Launcher\OrionLauncher.exe
 
-* Siga o passo a passo das [[Configurações Iniciais]]
+* Siga o passo a passo:
+### [Vídeo Explicativo para configuração inicial do Orion](https://www.youtube.com/watch?v=QN1FqECj6Ao)
 
 ## Patches
 
