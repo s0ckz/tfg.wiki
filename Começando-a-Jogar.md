@@ -25,7 +25,7 @@ Como mostra as figuras abaixo, basta seguir o fluxo das telas.
 | Status | Skill para subir |
 | ------------- |:-------------:|
 | STR | [[Wrestling]] |
-| INT | Meditation ([[Inscription]]) |
+| INT | [[Meditation]] ou [[Inscription]] |
 | DEX | [[Hiding]] | 
 
 
