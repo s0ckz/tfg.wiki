@@ -10,7 +10,7 @@
 
 ```
 if skill 'bowcraft' < 70.1
-  usetype! '0x1bd1' '0'
+  usetype! '0x1bd1' '0' 'backpack'
   @automenu! '' 'arrow'
   pause '3000'
 else
