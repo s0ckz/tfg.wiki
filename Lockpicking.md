@@ -8,7 +8,7 @@
 
 ```
 if skill 'lockpicking' < 100.1
-  usetype! '0x14fb' '1601'
+  usetype! '0x14fb' '1601' 'backpack'
   waitfortarget 15000
   target! 'last'
   pause 4000
