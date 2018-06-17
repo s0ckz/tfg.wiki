@@ -8,7 +8,7 @@
 
 ```
 if skill 'Meditation' < 100.1
-  @usetype! '0x1f03' 'any'
+  @usetype! '0x1f03' 'any' 'backpack'
   pause 200
   useskill 'meditation'
   pause 2000
