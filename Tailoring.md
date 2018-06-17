@@ -33,7 +33,7 @@ waitfortarget 15000
 target! 'wheel' //wheel
 pause 2000
 while @findtype '0xfa0' '0' 'backpack' //spools
-  usetype '0xfa0'
+  usetype! '0xfa0' '0' 'backpack'
   waitfortarget 15000
   target! 'loom' //loom
   pause 1000
