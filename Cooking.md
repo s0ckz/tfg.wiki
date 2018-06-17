@@ -10,7 +10,7 @@
 ```
 if skill 'cooking' < 70.1
   for 20
-    usetype! '0x97f'
+    usetype! '0x97f' '0' 'backpack'
     @automenu! '' 'fish'
     pause '2800'
   endfor
