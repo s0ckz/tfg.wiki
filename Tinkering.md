@@ -21,7 +21,7 @@ if not @findobject 'containertink'
   promptalias 'containertink'
 endif
 if skill 'tinkering' < 30.6
-    usetype! '0x1ebc'
+    usetype! '0x1ebc' '0' 'backpack'
     @automenu! '' 'Parts' 'Parts' 'gears'
     pause '3000'
     while @findtype '0x1053' '0' 'backpack'
@@ -30,7 +30,7 @@ if skill 'tinkering' < 30.6
     endwhile
 else
   if skill 'tinkering' < 70.1
-      usetype! '0x1ebc'
+      usetype! '0x1ebc' '0' 'backpack'
       @automenu! '' 'Parts' 'Parts' 'clock parts'
       pause '3000'
       while @findtype '0x104f' '0' 'backpack'
