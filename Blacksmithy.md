@@ -10,7 +10,7 @@
 
 ```
 if skill 'blacksmithy' < 70.1
-  usetype! '0x1bef' '0'
+  usetype! '0x1bef' '0' 'backpack'
   @automenu! 'Blacksmithing' 'Shaped Iron'
   pause '1800'
 else
