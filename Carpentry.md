@@ -9,7 +9,7 @@
 
 ```
 if skill 'carpentry' < 70.1
-  usetype! '0x1034'  //saw
+  usetype! '0x1034' '0' backpack'  //saw
   @automenu! 'Carpentry' 'board'
   pause '2800'
 else
