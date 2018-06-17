@@ -19,7 +19,7 @@ if skill 'veterinary' < 100.1
   if counttype '0xe21' '0' 'backpack' > 0
     if hits 'animal1' <= 20
       msg 'all stop'
-      usetype! '0xe21'
+      usetype! '0xe21' 'any' 'backpack'
       waitfortarget 15000
       target! 'animal1'
       pause 3500
@@ -29,7 +29,7 @@ if skill 'veterinary' < 100.1
     endif
     if hits 'animal2' <= 20
       msg 'all stop'
-      usetype! '0xe21'
+      usetype! '0xe21' 'any' 'backpack'
       waitfortarget 15000
       target! 'animal2'
       pause 3500
