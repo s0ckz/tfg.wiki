@@ -16,7 +16,7 @@
 
 ```
 if skill 'alchemy' < 70.1
-  usetype! '0xf88' '0' //nightshade
+  usetype! '0xf88' '0' 'backpack' //nightshade
   @automenu! 'Alchemy Menu' 'Lesser Poison'
   pause '2800'
 else
