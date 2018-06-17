@@ -13,7 +13,7 @@ if not @findobject 'lixeira'
   promptalias 'lixeira'
 endif
 if skill 'cartography' < 70.1
-    usetype! '0x14ed'
+    usetype! '0x14ed' '0' 'backpack'
     pause '2800'
     while @findtype '0xe34' '48' 'backpack'
       moveitem! 'found' 'lixeira'
