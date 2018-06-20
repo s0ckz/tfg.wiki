@@ -8,7 +8,7 @@ Localização do training dummy em Britain:
 
 ![training-dummy](https://user-images.githubusercontent.com/34516062/39142844-38f045ea-4702-11e8-88c5-73bde4ee9d67.jpg)
 
-## Macro de Wrestling no Dummye
+### Macro de Wrestling no Dummye para UOS
 
 ```
 if skill 'wrestling' < 45.1
