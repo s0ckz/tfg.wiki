@@ -8,15 +8,20 @@
 
 ```
 if skill 'Meditation' < 100.1
-  @usetype! '0x1f03' 'any' 'backpack'
+  while mana 'self' > int 'self'
+    pause 2000
+    replay
+  endwhile
+  @usetype! '0x1f03' 'any' 'backpack'  //Robe of Bless
   pause 200
   useskill 'meditation'
-  pause 2000
+  pause 500
   msg '.strip'
-  pause 2000
+  pause 1000
 else
   headmsg 'Skill Completa!'
   pause 2000
   stop
 endif
+
 ```
