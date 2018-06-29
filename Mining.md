@@ -10,7 +10,8 @@
 * O buffer é um limitador diário, renovado todos os dias às 21h;
 * Após esgotar o buffer, continua pegando ore, porém, em menor quantidade.
 
-#### [Macro de Mining em Minoc para EasyUO](https://github.com/s0ckz/tfg/files/1844806/MinigTFGMinoc.txt)
+#### [Macro de Mining em Minoc para EasyUO](https://github.com/s0ckz/tfg/files/2151143/MinigTFGMinoc.txt)
+Macro Atualizado 29/06/2018.
 
 #### Ores disponíveis por ordem de raridade:
 ```
