@@ -27,7 +27,7 @@ endif
 | ------------- |:-------------:|:-------------:|:-------------:|:-------------:|
 | Rusty | +1 | 700 iron, 1000 ceramic, 100 rusty, 50 logs | 76,0 | 42,0% |
 | Old Copper | +2 | 700 iron, 1000 ceramic, 100 old copper, 50 logs | 78,0 | 45,5% |
-| Dull Copper | +3 | 700 iron, 1000 ceramic, 100 dull copper, 50 logs | 80,0 | 45,5% |
+| Dull Copper | +3 | 700 iron, 1000 ceramic, 100 dull copper, 50 logs | 80,0 | 45,0% |
 | Copper | +4 | 700 iron, 1000 ceramic, 100 copper, 50 logs | 82,0 | 48,0% |
 | Bronze | +5 | 700 iron, 1000 ceramic, 100 bronze, 50 logs | 84,0 | 50,0% |
 | Shadow | +6 | 700 iron, 1000 ceramic, 100 shadow, 50 logs | 86,0 | 51,5% |
