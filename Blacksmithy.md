@@ -18,3 +18,9 @@ else
   stop
 endif
 ```
+
+### Tabela de Armas Banhadas
+
+| Ingot | Dano PvM | Craft Forge | Skill BS | Revestimento |
+| ------------- |:-------------:|:-------------:|:-------------:|:-------------:|
+| Rusty | +1 | 700 iron, 1000 ceramic, 100 rusty | 76,0 | 45,5% |
