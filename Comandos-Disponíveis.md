@@ -67,6 +67,11 @@
 | i wish to release this | libera itens travados |
 | i wish to secure this | trava segura containers |
 | i wish to unsecure this | destrava containers |
+| .lock | trava itens no chão |
+| .unlock | libera itens travados |
+| .secure | trava segura containers |
+| .unsecure | destrava containers |
+| .turn | gira objetos |
 
 ### Comandos utilizados dentro de barcos
 
