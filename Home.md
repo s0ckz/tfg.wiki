@@ -4,6 +4,7 @@ Aqui você encontrará informações cruciais para curtir o shard da melhor form
 
 # Índice
 
+* [[Regras]]
 * [[Criando sua Conta na TFG Shard]]
 * [[Começando a Jogar]]
 * [[UOSteam]]
