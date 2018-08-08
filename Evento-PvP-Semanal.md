@@ -3,6 +3,7 @@
 - Campeonatos 1x1 todas as terças, quintas e domingo às 22h - 16 vagas. 
   Caso não completem as vagas em 10 minutos, será cancelado automaticamente e um novo abrirá com 8 vagas.
   As muralhas do gate subirão 10 segundos após o primeiro anúncio. (Entrada na Commerce Room)
+- No camp. 1x1 do Domingo, as quatro primeiras vagas serão reservadas para os que mais pontuaram nos dois camp. 1x1 anteriores. Caso os players não estejam na Commerce Room no momento do gate, o acesso será liberado após 5 minutos.
 
 * Pontuação: primeiro lugar = 4 pontos
 * Pontuação: segundo lugar = 2 pontos
