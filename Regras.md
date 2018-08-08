@@ -45,3 +45,14 @@ Acusar algo ou alguém de qualquer ato sem a devida comprovação é passível d
 Reiteramos que jogar na TFG é um privilégio de poucos e que a Administração do Shard não tem que aceitar condutas ilegais, perturbação ou mal comportamento.
 
 Qualquer um destes atos será coibido na medida que se achar correta.
+
+### Negociações
+
+Venda de contas e itens por dinheiro real é permitida. Caso precisem de mediação pela Staff, será cobrado 15% da transação. Isso inclui:
+
+- Garantia de entrega 
+- Mudança de email da conta, zerar kills e mudança de Nick;
+- Os 15% se convertem em VIP coins;
+- Essa taxa serve para ajudar o Shard na hospedagem.
+
+É tambem permitida a venda sem intermédio da Staff, mas fica a cargo dos Players caso aconteça algo errado. A responsabilidade da Staff aqui se anula.
