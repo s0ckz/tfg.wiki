@@ -55,6 +55,7 @@
 | .fs | utilizar scroll flame strike |
 | .cl | utilizar scroll chain lightning |
 | .war_status | verifica warmode status |
+| .mypvmdamage | [[Evento PvM Semanal]] |
 
 
 ### Comandos utilizados dentro de casas
