@@ -11,7 +11,7 @@ Aqui você encontrará informações cruciais para curtir o shard da melhor form
 * [[Orion]]
 * [[Perguntas Frequentes (FAQ)]]
 * [[Comandos Disponíveis]]
-* [[Skills]]
+* [[Skills]] (Macros)
 * [[Spells]]
 * [[Power Scrolls]]
 * [[Recipe Scrolls]]
