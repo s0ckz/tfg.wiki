@@ -22,6 +22,7 @@
 | .gc msg | mensagem para guilda |
 | .gonline | coordenadas e região dos amigos da guild |
 | .gon | coordenadas dos amigos da guild |
+| i resign from my guild | sair da guild |
 | .recall página,posição | recall pelo Rune Book |
 | .gate página,posição | gate pelo Rune Book |
 | .recall set | escolher Rune Book principal |
