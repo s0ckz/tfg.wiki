@@ -65,3 +65,4 @@
 | Deed Ethereal Mount | Montaria Newbie Transparente |
 | Paragon Talisman | Aplica cor de Paragon na Montaria Ethereal |
 | Exceptional Runebook | Runebook com mais funções e mais runas |
+| Rust's Dagger | Explode explosion potion instantâneo | 
