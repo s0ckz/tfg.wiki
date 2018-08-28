@@ -5,7 +5,8 @@
 * Os NPCs Skill Teachers gostam de se esconder em dungeons, e trocam de lugar todos os dias as 21h;
 * Após decifrada, clique duas vezes na scroll e veja o que será preciso fazer para evoluir a skill;
 
-**Obs.: Atualmente estão disponíveis recipe apenas para as skills Alchemy, Animal Taming, Inscription, Mining e Poisoning.**
+**Obs.: Atualmente estão disponíveis recipe apenas para as skills:
+Alchemy, Animal Taming, Inscription, Mining, Poisoning e Blacksmithy.**
 
 ### Exemplo de Recipe Scroll
 
