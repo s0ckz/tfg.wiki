@@ -4,6 +4,6 @@
 * As Skills Combats possuem rate easy + 0,1% por acerto;
 * Sobe no archery butte até 45.0;
 
-Localização do archery butte em Skara Brae:
+Localização do archery butte em Britain:
 
-![archery](https://user-images.githubusercontent.com/34516062/39143885-847fc4e2-4705-11e8-820c-b95b47a9c701.jpg)
+![training-dummy](https://user-images.githubusercontent.com/34516062/39142844-38f045ea-4702-11e8-88c5-73bde4ee9d67.jpg)
