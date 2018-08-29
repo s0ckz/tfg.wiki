@@ -30,3 +30,4 @@ Como mostra as figuras abaixo, basta seguir o fluxo das telas.
 
 * É permitida a criação de até 5 (cinco) contas por CPF. 
 * É permitido o login simultâneo de 2 (duas) contas.
+* Para logar mais de uma conta: [Client 5.0.8.3 (Multi)](https://github.com/s0ckz/tfg/files/2330979/client.5083.zip)
