@@ -1,7 +1,7 @@
 ## Download
 
-UO + Orion: [clique aqui](http://www.tfg.com.br/site/orion)
-Client 5.0.8.3: [clique aqui](https://github.com/s0ckz/tfg/files/2330979/client.5083.zip)
+* UO + Orion: [clique aqui](http://www.tfg.com.br/site/orion)
+* Client 5.0.8.3: [clique aqui](https://github.com/s0ckz/tfg/files/2330979/client.5083.zip)
 
 ## Instruções
 
