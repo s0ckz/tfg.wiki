@@ -14,9 +14,10 @@
 
 
 ### Scripts para PvP no Assistente UOS
-
+[Profile-TFG-UOS.zip](https://github.com/s0ckz/tfg/files/2330935/Profile-TFG-UOS.zip)
 
 ### Scripts para PvP no Assistente Orion
-[Autoload-TFG.zip](https://github.com/s0ckz/tfg/files/2329664/Autoload-TFG.zip)
+[Autoload-TFG-Orion.zip](https://github.com/s0ckz/tfg/files/2330705/Autoload-TFG.zip)
 
 ### Scripts para PvP no Assistente Injection
+[Autoload-TFG-Injection.zip](https://github.com/s0ckz/tfg/files/2330730/autoload-TFG-injection.zip)
