@@ -2,7 +2,7 @@
 | ------------- |:-------------:|:-------------:|
 | Camp. 1x1 | 22h | 3ª, 5ª, Dom |
 | CTF | 16h | 2ª, 6ª, Dom |
-| Paint Ball | 16h | Sáb |
+| Paint Ball | 16h | 4ª, 6ª |
 | Prismas | 20h | Todo Dia |
 | Rust Dragon | 21h | 2ª |
 
