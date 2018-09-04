@@ -8,6 +8,7 @@
 * Monstro do Mês de Junho / 2018: Piratas;
 * Monstro do Mês de Julho / 2018: Piratas;
 * Monstro do Mês de Agosto / 2018: Air/Fire/Water/Ice/Poison/Earth Elementals;
+* Monstro do Mês de Setembro / 2018: Lizardman;
 
 * Drops possíveis: Gemas Mágicas, Paragon Ethereal Mount Talisman, Deed Ethereal Mount, Panos True, Mapas do Tesouro Level 4 / 5, Power Scrolls;
 * Gemas Mágicas: Junte as 15 possíveis! Você poderá trocá-la por itens que o ajudarão bastante in-game.
