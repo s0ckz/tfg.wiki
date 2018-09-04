@@ -21,3 +21,5 @@
 
 ### Scripts para PvP no Assistente Injection
 [Autoload-TFG-Injection.zip](https://github.com/s0ckz/tfg/files/2330730/autoload-TFG-injection.zip)
+
+Dica: [[Resolução de Tela no Injection]]
