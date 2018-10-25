@@ -2,6 +2,7 @@
 * Para escavar o tesouro é preciso de uma pá especial chamada Copper Alloy Shovel, feita com a skill [[Tinkering]];
 * Se o player não possuir a skill necessária tanto para decifrar quanto para escavar, podem ser utilizados ítens especiais que aumentam temporariamente cada skill;
 * Quanto maior o level do mapa, mais difíceis são os monstros que protegem o tesouro;
+* Existe um tempo máximo de 10 minutos para matar os monstros guardiões do tesouro (20 minutos para o Artic Ogre Lord do mapa Lvl 6);
 * Veja abaixo a tabela com os requisitos para cada tipo de mapa.
 
 
